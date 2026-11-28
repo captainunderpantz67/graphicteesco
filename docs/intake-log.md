@@ -1,4 +1,4 @@
-RUNNING lane B since 2026-11-28 21:29 UTC
+2026-11-28 21:50 UTC — [B] built, REVIEW #1112 fishing t-shirts page push and #1113 hunting t-shirts page push (collections.ts only; 10 and 8 live products fact-checked via Admin API; astro build passes in 3 modes, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items. #1030 still needs Admin writes + Search Console. No lock held.
 
 2026-11-28 17:41 UTC — [B] built, REVIEW #1111 western hoodies page push (collections.ts only; 12 live products fact-checked via Admin API; astro build passes in 3 modes, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1110, #1111). No lock held.
 
