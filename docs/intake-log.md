@@ -1,3 +1,5 @@
+RUNNING lane B since 2026-11-28 21:29 UTC
+
 2026-11-28 17:41 UTC — [B] built, REVIEW #1111 western hoodies page push (collections.ts only; 12 live products fact-checked via Admin API; astro build passes in 3 modes, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1110, #1111). No lock held.
 
 2026-11-28 17:32 UTC — [B] built, REVIEW #1110 anime hoodies page push (collections.ts only; 10 live products fact-checked via Admin API; astro build passes in 3 modes, fal $0, outside caps; 0 new products). 1 of 2 items; next #1111.
