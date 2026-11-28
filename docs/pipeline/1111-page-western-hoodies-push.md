@@ -1,4 +1,4 @@
-status: READY
+status: REVIEW
 lane: E
 type: redo
 id: 1111
@@ -18,3 +18,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ---
 ## Log
 - 2026-11-27 23:40 UTC director: brief written, READY ($0). Never-pushed page with 6+ live (Admin count 2026-11-27: 12 live); every never-pushed KD-35-or-under page left is under 6 live (cropped graphic tees 5, half-zip pullovers 5, capybara hoodies 5).
+- 2026-11-28 17:40 UTC [B]: built, REVIEW. collections.ts only: new title/meta, answer-first intro, 2 H2s, 6 added FAQs (8 total), 12 live ACTIVE facts from Admin read, zip not called embroidered. astro build passes normal, 2026-12-02, 2026-12-06; Dec 6 has no Dec 4 claim; links built (200 in dist).
