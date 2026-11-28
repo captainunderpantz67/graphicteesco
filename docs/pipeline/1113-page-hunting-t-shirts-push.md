@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: B
 type: redo
 id: 1113
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-28 14:45 UTC director: brief written, READY ($0). Never-pushed KD 36-50 page with 6+ live (Admin count 2026-11-28: 8 live).
 - 2026-11-28 UTC [B]: built, REVIEW. Only src/data/collections.ts changed (niche() wrapped: title, meta, intro, 2 sections, 7 added FAQs = 8 total). Fact-check: 8 ACTIVE, all $24.99, solid-color Bella+Canvas 3001 tees, no camo tees (FAQ says so, points to camo hoodies); printed lines read from product copy; no Mossy Oak/Realtree. astro build passes normal, PRICE_DATE=2026-12-02, 2026-12-06 (Dec 6: no order-by-Dec-4, no 24.99/34.99); links to hunting-hoodies and camo-hoodies built, not noindexed; no audit ERROR for the page. kd source: RankHero 2026-10-06 entry, not re-measured.
+- 2026-11-28 23:35 UTC director: LIVE after 2 fixes (R8.6). The camo hoodies page includes all-over-print pink camo and an AOP zip, so 'printed on real camo heavyweight fleece' became 'most of them on camo heavyweight fleece' (section and FAQ); 'the hunter himself' -> 'the hunter'. Printed lines checked against Shopify Stories (Tag Soup, Tree Sitter, Deer Diary, Opening Day, Quack of Dawn, No Deer Today). Read in 3 builds. Position unknown.

@@ -1,5 +1,5 @@
 ---
-status: REVIEW
+status: LIVE
 lane: W
 type: article
 cluster: tees
@@ -18,3 +18,4 @@ slug: guy-gifts
 - `npx astro build`: passes (167 pages; drafts are not built).
 ## Log
 - 2026-11-28 UTC writer: drafted.
+- 2026-11-28 23:35 UTC director: APPROVED, LIVE (draft: line removed; Nov 28 Chicago article 1 of 2). Keyword guy gifts 9,900 / KD 29 confirmed from #584's 2026-10-18 measure (under 90 days), unowned (only 'car guy gifts' claimed). All 6 picks ACTIVE with the stated prices, colors (tee 10/8/8 colors) and sizes in Shopify; picks reused at most once elsewhere. Read in 3 builds: Dec 2 reprices to $29.99/$44.99 and the pair total to $59.98, Dec 6 swaps every order-by line. R2.10: gift phrase is a guide target only.

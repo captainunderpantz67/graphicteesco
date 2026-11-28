@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: B
 type: redo
 id: 1112
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-28 14:45 UTC director: brief written, READY ($0). Never-pushed KD 36-50 page with 6+ live (Admin count 2026-11-28: 10 live, 1 DRAFT not counted).
 - 2026-11-28 UTC [B]: built, REVIEW. Only src/data/collections.ts changed (niche() wrapped in an override: title, meta, intro, 2 sections, 7 added FAQs = 8 total with the template one). Fact-check: 10 ACTIVE, 1 DRAFT (Knot Today) not counted, all $24.99; printed lines read from product copy. astro build passes normal, PRICE_DATE=2026-12-02, 2026-12-06 (Dec 6: no order-by-Dec-4, no 24.99/34.99); page ~1,800 words incl. grid; links /hoodies/fishing-hoodies/, gifts-for-fishermen, fishing-gifts-for-dad, fishing-shirts-for-men built, not noindexed. Source for kd/volume: RankHero collections.ts entry, not re-measured. Dropped brief's 'best funny fishing shirts' guide link: no built route. Seo audit: no ERROR lines for this page.
+- 2026-11-28 23:35 UTC director: LIVE after 2 fixes (R8.6). (1) Section said Lake Life and Sunrise Strike 'skip the joke': Sunrise Strike prints TECHNICALLY STILL FISHING, so it now names that joke and Lake Life alone keeps the scene. (2) FAQ said Casting Doubt is also on the fishing hoodies: no Casting Doubt hoodie exists; now Reel Talk, Lake Life and Out-Fished Him. Again. (all live in /hoodies/fishing-hoodies/). Read in 3 builds. Position unknown.

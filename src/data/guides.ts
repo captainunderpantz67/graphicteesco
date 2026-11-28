@@ -6067,7 +6067,6 @@ const rawGuides: Guide[] = [
     h1: 'Guy Gifts: Funny Shirts for the Guy Whose Hobby Nobody Else Buys For',
     date: '2026-11-28',
     cluster: 'tees',
-    draft: true,
     answer: 'A good gift for a guy is a funny shirt about the thing he already does. Graphic Tees Co. has original designs for the drummer (The Neighbors Love Me, tee $24.99, hoodie $39.99), the lineman (Bad Weather Is My Overtime, tee $24.99), the runner (I Only Run Downhill, tee $24.99), the firefighter (Yes, One Cat. Once., hoodie $39.99) and the guy who skips the hike (The Mountains Called. Left Them on Read., hoodie $39.99). Those are sale prices through November 30, 2026; from December 1 tees are $29.99 and hoodies $44.99. Each is printed after you order. Order by December 4, 2026 for Christmas.',
     picks: [
       {

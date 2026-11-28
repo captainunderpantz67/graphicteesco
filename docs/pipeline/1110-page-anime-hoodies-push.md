@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: C
 type: redo
 id: 1110
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-27 23:40 UTC director: brief written, READY ($0). Never-pushed page with 6+ live (Admin count 2026-11-27: 10 live); every never-pushed KD-35-or-under page left is under 6 live (cropped graphic tees 5, half-zip pullovers 5, capybara hoodies 5).
 - 2026-11-28 17:30 UTC [B]: built, REVIEW. collections.ts only: new title/meta, answer-first intro, 2 H2s (original cel art; anime shirts + Y2K hoodies links), 6 added FAQs (8 total), 10 live ACTIVE facts from Admin read, zip not called embroidered. astro build passes normal, 2026-12-02, 2026-12-06; Dec 6 has no Dec 4 claim; page about 3,400 words incl. chrome.
+- 2026-11-28 23:35 UTC director: LIVE. Read in 3 builds (normal, Dec 2, Dec 6; Dec 2 meta 'from $44.99', zip $62.99, Dec 6 cutoff swapped). Facts re-read in Shopify (Main Character, Background Energy cropped S-2XL, Kaiju Naps zip prints DESTROYER OF CITIES, LOVER OF NAPS on the back, Gold Is Overrated pullover). Fixed (R8.6): intro said every blank runs from S (the heavyweight starts at XS, the cropped stops at 2XL) -> 'sizes up to 3XL (some go to 5XL)'. Position unknown.
