@@ -6145,6 +6145,93 @@ const rawGuides: Guide[] = [
       { q: 'When should I order a gift for a guy for Christmas?', a: 'Order by Friday, December 4, 2026. Graphic Tees Co. prints each piece in 2–5 business days and delivery takes about 3–8 business days, up to 13 business days in total.' },
     ],
   },
+  {
+    // Writer lane W (2026-11-29), draft. Keyword: secret santa gifts for men 27,100 / KD 9 (RankHero via scripts/keyword-gap.py, measured 2026-10-18 per docs/pipeline/616; NOT re-pulled this run, RankHero returned 403 unattended). Editorial gift phrase, guide target only (R2.10). Unowned: product #616 claims 'secret santa gift' and #617 'funny secret santa gifts'; this exact phrase is in no collection, product or guide. Director: confirm the keyword.
+    // Facts (art, colors, sizes, fabrics, prices) from the LIVE Shopify Stories read 2026-11-28 and 2026-11-29; policies and dates from the sibling guy-gifts and xmas-gifts-for-him guides and site.ts. FAQ questions are not from PAA or GSC (not available unattended).
+    // Angle: the under-$25 tee for the guy you drew, matched to what he does. No pick leads another guide (checked in guides.ts); the Drew Your Name tee is left out because it is not in fresh-designs.json. Every handle is in src/data/fresh-designs.json.
+    // Siblings linked by slug: guy-gifts, xmas-gifts-for-him, funny-gifts-for-dad, cheap-christmas-gifts, christmas-gifts-for-coworkers, white-elephant-gifts. Planned, not live: funny-secret-santa-gifts.
+    slug: 'secret-santa-gifts-for-men',
+    keyword: 'secret santa gifts for men',
+    title: 'Secret Santa Gifts for Men: Funny Tees Around $25',
+    description: 'Secret Santa gifts for men who hunt, play pickleball, lift or climb poles: funny original tees at $24.99, printed to order with a free size exchange.',
+    h1: 'Secret Santa Gifts for Men: Funny Tees for the Guy You Drew',
+    date: '2026-11-29',
+    cluster: 'tees',
+    answer: 'A good Secret Santa gift for a man is a funny tee about what he does on weekends, because it shows you paid attention without costing much. Graphic Tees Co. has original tees for the duck hunter (Quack of Dawn), the deer hunter (Today’s Special: Tag Soup), the pickleball player (My Partner Says It Was Out.), the lifter (Peaked in 1898) and the lineman (Bad Weather Is My Overtime), each $24.99 through November 30, 2026 and $29.99 from December 1. Every tee is printed after you order. Order by December 4, 2026 for Christmas.',
+    picks: [
+      {
+        h2: 'What is a funny Secret Santa gift for a guy who hunts ducks?',
+        body: ['Quack of Dawn. It is for the guy who sets the alarm for the hour before the ducks lift off.'],
+        items: [
+          { slogan: 'QUACK OF DAWN', tee: 'mens-hunting-marsh-morning-graphic-tee',
+            text: 'Three mallards lift off a reedy marsh at sunrise past a small wooden duck blind, a steaming thermos cup resting on its edge, with QUACK OF DAWN lettered above in vintage capitals. The tee is $24.99 in seven colors (Black, Navy, Dark Grey Heather, Military Green, Army, Soft Cream and White), sizes XS to 5XL, in a lightweight 4.2 oz cotton.' },
+        ],
+      },
+      {
+        h2: 'What do you give a hunter who ate tag soup this year?',
+        body: ['Today’s Special: Tag Soup. Tag soup is hunters’ slang for a season that ends with an unfilled tag, and this one turns it into a diner menu.'],
+        items: [
+          { slogan: 'TODAY’S SPECIAL: TAG SOUP', tee: 'mens-hunting-todays-special-tag-soup-graphic-tee',
+            text: 'A deer in a chef’s hat ladles a bowl of soup with an orange hunting tag floating in it, set out like a vintage diner menu with Today’s Special across the top and Served Fresh Every Season under the bowl. The tee is $24.99 in Military Green, Dark Grey Heather and Black, sizes S to 4XL.' },
+        ],
+        links: [{ href: '/hunting-t-shirts/', text: 'Hunting t-shirts' }],
+      },
+      {
+        h2: 'What is a good Secret Santa gift for a guy who plays pickleball?',
+        body: ['My Partner Says It Was Out. It is for the player who has had the line-call argument at every open play.'],
+        items: [
+          { slogan: 'MY PARTNER SAYS IT WAS OUT.', tee: 'unisex-pickleball-my-partner-says-it-was-out-graphic-tee',
+            text: 'A 1950s sports-program scene: a man in a mustard sweater and headband jabs a finger at a pickleball on the white line while a woman in a striped top and cap crosses her arms and looks away, paddles in both their hands, on a worn red court. The tee is $24.99 in eight colors, sizes S to 4XL.' },
+        ],
+      },
+      {
+        h2: 'What do you give the lifter who still talks about his best day?',
+        body: ['Peaked in 1898. Every gym has a guy who brings up his best day at every chance.'],
+        items: [
+          { slogan: 'PEAKED IN 1898', tee: 'mens-gym-old-school-strength-graphic-tee',
+            text: 'A mustached strongman in a leopard-print singlet and red tights holds a barbell with a round globe on each end overhead on a small wooden platform, drawn like a circus-poster engraving, with PEAKED IN 1898 underneath in worn hand-lettered capitals. The tee is $24.99 in four light colors (Vintage White, White, Athletic Heather and Heather Dust), sizes XS to 4XL; Vintage White runs XS to 2XL.' },
+        ],
+        links: [{ href: '/mens-gym-shirts/', text: 'Men’s gym shirts' }],
+      },
+      {
+        h2: 'What do you give a lineman for Secret Santa?',
+        body: ['Bad Weather Is My Overtime. It is for the lineman whose phone rings first when the wind picks up.'],
+        items: [
+          { slogan: 'BAD WEATHER IS MY OVERTIME.', tee: 'mens-lineman-bad-weather-is-my-overtime-graphic-tee',
+            text: 'A grinning lineman in a yellow hard hat, navy coveralls and red boots crouches on a wooden pole crossarm, wires and insulators around him, rain streaking past and a yellow lightning bolt in the corner. The tee is $24.99 in eight colors, sizes S to 4XL. It is a casual tee, not flame-resistant or protective clothing.' },
+        ],
+        links: [{ href: '/graphic-tees-for-men/', text: 'Men’s graphic tees' }],
+      },
+    ],
+    sections: [
+      { h2: 'What makes a good Secret Santa gift for a man?',
+        body: ['Something that fits a price limit and still looks chosen for him. A tee about his hunting season, his pickleball partner or his old lifting records shows you listened when you drew his name. A generic mug or candle does not.',
+          'Graphic Tees Co. designs are original art with the joke set in big type. They carry no team, brand or character logos, so there is nothing to explain at the gift table.'],
+        links: [{ href: '/christmas-shirts-for-men/', text: 'Men’s Christmas shirts' }] },
+      { h2: 'How much should a Secret Santa gift cost?',
+        body: ['Your group sets the limit, so check it first. [[Every tee here is $24.99 through November 30, 2026, which fits a $25 limit.||Every tee here is $29.99 from December 1, so it fits a $30 limit but not a $25 one.]]',
+          'Free US shipping starts at $45, so a single tee ships for a flat $4.95. Order it to your own address if the exchange is in person.'],
+        links: [{ href: '/guides/cheap-christmas-gifts/', text: 'Cheap Christmas gifts' }] },
+      { h2: 'What if you barely know the guy you drew?',
+        body: ['Ask a coworker what he does on weekends, or look at his desk. Hunting, pickleball and the gym each cover a lot of men, and every tee here ships in sizes up to at least 4XL.',
+          'Within 30 days of delivery, Graphic Tees Co. sends one replacement in a new size free, and he does not have to mail the first one back. If an order arrives misprinted, damaged or defective, send a photo within 30 days and it is reprinted free or refunded.'],
+        links: [{ href: '/shipping-returns/', text: 'Shipping and returns' }] },
+      { h2: 'When should you order a Secret Santa gift?',
+        body: ['For Christmas, order by Friday, December 4, 2026 to leave a margin. Printing takes 2–5 business days and delivery about 3–8 business days, up to 13 business days in total, and Christmas is Friday, December 25. Exact estimates show at checkout. If your exchange is earlier than that, order now.'] },
+      { h2: 'Where else can you find gifts for men?',
+        body: ['For a guy with an odd hobby, a dad, or a coworker you know better, these guides have more picks.'],
+        links: [{ href: '/guides/guy-gifts/', text: 'Guy gifts' }, { href: '/guides/xmas-gifts-for-him/', text: 'Xmas gifts for him' }, { href: '/guides/funny-gifts-for-dad/', text: 'Funny gifts for dad' }, { href: '/guides/christmas-gifts-for-coworkers/', text: 'Christmas gifts for coworkers' }, { href: '/guides/white-elephant-gifts/', text: 'White elephant gifts' }] },
+    ],
+    faqs: [
+      { q: 'What is a good Secret Santa gift for a man?', a: 'A funny tee about his hobby, like Quack of Dawn for a duck hunter or Peaked in 1898 for a lifter, from Graphic Tees Co. Tees are $24.99 through November 30, 2026 and $29.99 from December 1, all printed after you order.' },
+      { q: 'What is a good Secret Santa gift for a guy under $25?', a: 'Any Graphic Tees Co. tee in this guide, such as Today’s Special: Tag Soup or My Partner Says It Was Out. Each is $24.99 through November 30, 2026, then $29.99.' },
+      { q: 'What is a funny Secret Santa gift for a hunter?', a: 'Quack of Dawn for a duck hunter or Today’s Special: Tag Soup for a deer hunter, both tees from Graphic Tees Co. Each is $24.99 through November 30, 2026, in sizes up to 4XL or more.' },
+      { q: 'What if I get the size wrong?', a: 'Within 30 days of delivery, Graphic Tees Co. sends one replacement in a new size free, and you do not have to mail the first one back. The tees run up to 4XL, and Quack of Dawn runs to 5XL.' },
+      { q: 'Can I ship a Secret Santa gift to the office?', a: 'Yes, enter the office address at checkout. Graphic Tees Co. ships within the US, and orders of $45 or more ship free. A single tee ships for a flat $4.95.' },
+      { q: 'When should I order a Secret Santa gift for Christmas?', a: 'Order by Friday, December 4, 2026. Graphic Tees Co. prints each piece in 2–5 business days and delivery takes about 3–8 business days, up to 13 business days in total.' },
+    ],
+    draft: true,
+  },
 ];
 
 // Only approved guides are built and linked.
