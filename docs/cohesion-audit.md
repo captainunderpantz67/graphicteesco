@@ -1,6 +1,6 @@
-# Cohesion audit — 2026-11-29 14:43 UTC
+# Cohesion audit — 2026-11-29 23:43 UTC
 
-823 live products checked · **0 errors** · 536 warnings · 498 products with findings
+825 live products checked · **0 errors** · 538 warnings · 500 products with findings
 
 ERROR = a shopper or Google would see something wrong (wrong person, wrong garment, wrong grid, wrong price, missing photos, keyword collision). Fix before anything new ships. WARN = polish.
 
@@ -1007,6 +1007,9 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 ### Women's Christmas – Santa Gets All the Credit Crewneck Sweatshirt `womens-christmas-santa-gets-all-the-credit-crewneck-sweatshirt`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
+### Men's Christmas – Drew Your Name. Panicked. Crewneck Sweatshirt `mens-christmas-drew-your-name-panicked-crewneck-sweatshirt`
+- **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
+
 ### Men's HVAC – It's Always the Filter Tee `mens-hvac-did-you-change-the-filter-graphic-tee`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
@@ -1025,6 +1028,9 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 - **WARN** Non-holiday design (christmas raccoon) listed in "Men's Christmas Sweaters". → Only keep it there if the art is genuinely for that holiday.
 
 ### Men's Hunting – Today's Special: Tag Soup Sweatpants `mens-hunting-todays-special-tag-soup-sweatpants`
+- **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
+
+### Men's Christmas – Mom's Favorite Crewneck Sweatshirt `mens-christmas-moms-favorite-crewneck-sweatshirt`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
 ### Women's Dance Mom – Bun Tight, Wallet Empty Crewneck Sweatshirt `womens-dance-mom-bun-tight-wallet-empty-crewneck-sweatshirt`

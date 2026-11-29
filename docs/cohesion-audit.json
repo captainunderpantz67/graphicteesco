@@ -1,6 +1,6 @@
 {
- "at": "2026-11-29T14:43:26.428Z",
- "products": 823,
+ "at": "2026-11-29T23:43:57.612Z",
+ "products": 825,
  "findings": [
   {
    "level": "WARN",
@@ -2426,6 +2426,13 @@
   },
   {
    "level": "WARN",
+   "handle": "mens-christmas-drew-your-name-panicked-crewneck-sweatshirt",
+   "title": "Men's Christmas – Drew Your Name. Panicked. Crewneck Sweatshirt",
+   "msg": "No lifestyle cover photo.",
+   "fix": "Generate one (fal) in the product's world and add it to covers.ts."
+  },
+  {
+   "level": "WARN",
    "handle": "mens-hvac-did-you-change-the-filter-graphic-tee",
    "title": "Men's HVAC – It's Always the Filter Tee",
    "msg": "No lifestyle cover photo.",
@@ -2477,6 +2484,13 @@
    "level": "WARN",
    "handle": "mens-hunting-todays-special-tag-soup-sweatpants",
    "title": "Men's Hunting – Today's Special: Tag Soup Sweatpants",
+   "msg": "No lifestyle cover photo.",
+   "fix": "Generate one (fal) in the product's world and add it to covers.ts."
+  },
+  {
+   "level": "WARN",
+   "handle": "mens-christmas-moms-favorite-crewneck-sweatshirt",
+   "title": "Men's Christmas – Mom's Favorite Crewneck Sweatshirt",
    "msg": "No lifestyle cover photo.",
    "fix": "Generate one (fal) in the product's world and add it to covers.ts."
   },
