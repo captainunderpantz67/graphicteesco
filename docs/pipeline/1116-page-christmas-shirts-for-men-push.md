@@ -1,4 +1,4 @@
-status: READY
+status: BUILDING [B]
 lane: A
 type: redo
 id: 1116

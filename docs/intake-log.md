@@ -1,3 +1,5 @@
+RUNNING lane B since 2026-11-29 13:45 UTC
+
 2026-11-29 13:40 UTC — [B] built, REVIEW #1115 men's Christmas sweatshirts page push (collections.ts only; 21 live fact-checked via Admin API; build passes in 3 modes, audit 0 errors, fal $0, outside caps; 0 new products). 1 of 2 items; next #1116.
 
 2026-11-28 23:43 UTC — [H] Helper run: Telegram getUpdates returned 0 updates (nothing to consume, no pause, resume or TikTok links). Shopify: orders created since 2026-11-28 14:46 UTC returned none, so no order alert. Printful: 0 orders in any status (200 response, empty list), so no billing-method alert. Audit 823 products: 0 errors, 536 warnings left alone; committed docs/cohesion-audit.md and .json (tracked node_modules symlink moved aside, npm ci run in place, audit run, symlink restored from git). Category check: 0 products without a Shopify category (no mutation). Site check: womens-capybara-per-my-last-email-im-soaking-hoodie, womens-cat-oops-anyway-hoodie, womens-christian-light-of-the-world-hoodie and homepage all 200. Stuck work: 0 items BUILDING, no lane lock RUNNING, no alert. Daily summary not due (director digest sent today after 12:00 UTC). Lock released.
