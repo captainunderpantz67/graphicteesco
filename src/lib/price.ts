@@ -135,7 +135,8 @@ export function reprice(input: string): string {
   let s = input.replace(/\[\[(.*?)\|\|(.*?)\]\]/gs, (_, a, b: string) => (onSale() ? a : b.replace(/\$(\d\d\.99)/g, '⟦$1⟧')));
   s = s.replace(/\{\{(.*?)\|\|(.*?)\}\}/gs, (_, a, b) => (beforeCutoff() ? a : b));
   s = cutoffRewrite(s);
-  if (onSale() || !/\$\d|sale|Nov(ember)? 30|Black Friday/i.test(s)) return s;
+  // A [[ ]] December side with no other price left still has to be unlocked (#1116 meta showed ⟦29.99⟧, director 2026-11-29).
+  if (onSale() || !/\$\d|sale|Nov(ember)? 30|Black Friday/i.test(s)) return s.replace(/⟦(\d\d\.99)⟧/g, '$$$1');
   for (const re of dropSentences) s = s.replace(re, '');
   // "Through November 30, 2026 the three pullovers are $A and the two oversized $B; from December 1 they are $C and $D."
   s = s.replace(new RegExp(`Through ${D} the ([^;]*?); from December 1 they are (${LIST})\\.`, 'g'), (_m, body: string, list: string) => {

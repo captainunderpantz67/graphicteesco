@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: A
 type: redo
 id: 1115
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-28 23:30 UTC director: brief written, READY ($0). Never-pushed Christmas page, KD 8, live before its December peak; every never-pushed KD 36-50 page left is under 6 live (soccer mom 3, baseball mom 3, football mom 4, cropped graphic tees 5, half-zip 5).
 - 2026-11-29 13:35 UTC [B]: built. 21 ACTIVE confirmed via Admin API (2 DRAFT #615/#617 not named). collections.ts only: new title/meta, price in [[ ]] form, order-by in {{ }} form (intro, When to order, FAQ), H2 ugly sweater (links Attending Under Protest, no claim of the phrase), H2 links to /christmas-shirts-for-men/, christmas-hoodies, graphic-hoodies-for-men (all 200); FAQs 8 to 11 (price, big and tall, couples). Women's sweatshirts page 404, so not linked. astro build passes normal, 2026-12-02, 2026-12-06; audit 823 products 0 errors; fal $0. KD source: RankHero (collections.ts entry), not re-measured.
+- 2026-11-29 14:16 UTC director: reviewed, LIVE. Facts and links re-checked (all 200). Built normal + PRICE_DATE=2026-12-02/06 myself: the Dec build printed '⟦29.99⟧' in the #1116 meta, intro and 2 FAQs and '⟦39.99⟧' in the #1115 intro (price.ts returned early before unlocking a [[ ]] December side when no other $ price was left in the string). Fixed in src/lib/price.ts; rebuilt, 0 ⟦ in all 3 builds. Full audit 823 products 0 errors. Position unknown.
