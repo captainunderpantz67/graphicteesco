@@ -6152,7 +6152,7 @@ const rawGuides: Guide[] = [
     // Siblings linked by slug: guy-gifts, xmas-gifts-for-him, funny-gifts-for-dad, cheap-christmas-gifts, christmas-gifts-for-coworkers, white-elephant-gifts. Planned, not live: funny-secret-santa-gifts.
     slug: 'secret-santa-gifts-for-men',
     keyword: 'secret santa gifts for men',
-    title: 'Secret Santa Gifts for Men: Funny Tees Around $25',
+    title: 'Secret Santa Gifts for Men: Funny Tees Under $30',
     description: 'Secret Santa gifts for men who hunt, play pickleball, lift or climb poles: funny original tees at $24.99, printed to order with a free size exchange.',
     h1: 'Secret Santa Gifts for Men: Funny Tees for the Guy You Drew',
     date: '2026-11-29',
@@ -6217,7 +6217,7 @@ const rawGuides: Guide[] = [
           'Within 30 days of delivery, Graphic Tees Co. sends one replacement in a new size free, and he does not have to mail the first one back. If an order arrives misprinted, damaged or defective, send a photo within 30 days and it is reprinted free or refunded.'],
         links: [{ href: '/shipping-returns/', text: 'Shipping and returns' }] },
       { h2: 'When should you order a Secret Santa gift?',
-        body: ['For Christmas, order by Friday, December 4, 2026 to leave a margin. Printing takes 2–5 business days and delivery about 3–8 business days, up to 13 business days in total, and Christmas is Friday, December 25. Exact estimates show at checkout. If your exchange is earlier than that, order now.'] },
+        body: ['For Christmas, order by Friday, December 4, 2026 to leave a margin. Printing takes 2–5 business days and delivery about 3–8 business days, up to 13 business days in total, and Christmas is Friday, December 25. Exact estimates show at checkout.{{ If your exchange is earlier than that, order now.||}}'] },
       { h2: 'Where else can you find gifts for men?',
         body: ['For a guy with an odd hobby, a dad, or a coworker you know better, these guides have more picks.'],
         links: [{ href: '/guides/guy-gifts/', text: 'Guy gifts' }, { href: '/guides/xmas-gifts-for-him/', text: 'Xmas gifts for him' }, { href: '/guides/funny-gifts-for-dad/', text: 'Funny gifts for dad' }, { href: '/guides/christmas-gifts-for-coworkers/', text: 'Christmas gifts for coworkers' }, { href: '/guides/white-elephant-gifts/', text: 'White elephant gifts' }] },
@@ -6230,7 +6230,7 @@ const rawGuides: Guide[] = [
       { q: 'Can I ship a Secret Santa gift to the office?', a: 'Yes, enter the office address at checkout. Graphic Tees Co. ships within the US, and orders of $45 or more ship free. A single tee ships for a flat $4.95.' },
       { q: 'When should I order a Secret Santa gift for Christmas?', a: 'Order by Friday, December 4, 2026. Graphic Tees Co. prints each piece in 2–5 business days and delivery takes about 3–8 business days, up to 13 business days in total.' },
     ],
-    draft: true,
+    draft: false,
   },
 ];
 

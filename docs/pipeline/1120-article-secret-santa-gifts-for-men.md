@@ -1,5 +1,5 @@
 ---
-status: REVIEW
+status: LIVE
 lane: W
 type: article
 cluster: tees
@@ -17,3 +17,4 @@ slug: secret-santa-gifts-for-men
 - `npx astro build`: passes (drafts are not built).
 ## Log
 - 2026-11-29 UTC writer: drafted.
+- 2026-11-29 23:24 UTC director: LIVE (draft: false; Nov 29 Chicago article 1 of 2). Keyword confirmed: secret santa gifts for men 27,100 / KD 9, guide target only (R2.10), not owned elsewhere. Fixed before LIVE (R8.6): title said 'Funny Tees Around $25', false from Dec 1 (tees $29.99): now 'Under $30'; the 'If your exchange is earlier than that, order now' sentence dangled after the Dec 5 cutoff rewrite: wrapped in {{ ||}}. Dec 2 / Dec 6 rewrites read: prices and cutoff right. Built with PRICE_DATE=2026-12-06: 0 ⟦/{{/[[, every guide and product link resolves.

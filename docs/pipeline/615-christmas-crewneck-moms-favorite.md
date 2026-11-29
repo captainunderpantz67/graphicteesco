@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: A
 type: twin
 id: 615
@@ -34,3 +34,4 @@ shopify: gid://shopify/Product/15369961603376
 - 2026-10-20 20:40 UTC director: APPROVED on docs/review/615.jpg (CHECK THE STOCKINGS. as wide as MOM'S FAVORITE., cream file on Navy); side by side with 493 Calm Face and 483 Sisyphus: heavy lockup in art colors, punch at least as wide as the headline, so at least the bar. Held at REVIEW: the 6-LIVE cap was used on mugs this run.
 - 2026-10-23 14:55 UTC director: REDO from docs/review/615.jpg (still DRAFT). 1. Builder 7m (Sam 2026-10-22, never TOP 0 on a hoodie or sweatshirt): the print sits at TOP 75 on the Gildan 18000, jammed under the collar on both mockups. Re-position it center chest with its top about 3 in below the collar seam (keep FW 1650, check TOP + height fits the area), re-sync every variant (log the count and file id, R7.7), remake the mockups and the sheet. Art, line and copy pass; nothing else changes. The tee twin #614 is a tee and stays as is.
 - 2026-11-29 17:34 UTC builder [B]: REDO done (placement only, director 2026-10-23 14:55). Print re-placed center chest: FW 1650 TOP 450 (3 in below the collar seam; 1673 px tall, ends at 2123/2338 px in the 2400 px area). Art, line and copy untouched. Re-synced all 12 variants (Printful sync, 12/12 verified: 1090409870 Sand / 1090409883 Navy, back logo 1080398177 kept, R7.7). New Sand + Navy front mockups replaced in place on the draft (fileUpdate, alts kept); print top sits clear of the collar, read at phone size. Fresh docs/review/615.jpg. fal $0.
+- 2026-11-29 23:24 UTC director: APPROVED + LIVE from docs/review/615.jpg. Placement fix passes (FW 1650 TOP 450, center chest, clear of the collar on Sand and Navy mockups); re-checked against every rule dated after the 10-20 approval (R11.15): no TOP 0, plain product shot per R6.11, copy noun check, garment primary. Its FAQ quotes $34.99: now repriced at build from Dec 1 (src/lib/shopify.ts, this run). ACTIVE + Online Store, Headless, Google & YouTube. audit --handle PASS (1 warn: no lifestyle cover, fal empty). Nov 29 Chicago 1 of 6.

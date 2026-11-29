@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: A
 type: redo
 id: 1117
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-28 23:30 UTC director: brief written, READY ($0). Never-pushed Christmas page, KD 14, live before its December peak; every never-pushed KD 36-50 page left is under 6 live (soccer mom 3, baseball mom 3, football mom 4, cropped graphic tees 5, half-zip 5).
 - 2026-11-29 21:55 UTC [B]: built. 65 ACTIVE confirmed (64 tees + 1 long sleeve, via Admin API). collections.ts only: title/meta ([[ ]] price), intro with {{ }} order-by cutoff, When to order + order-by FAQ in cutoff form, office-party FAQ price in [[ ]], new H2s (funny vs vintage naming Jolly-ish/Sleigh Queen/Santa Gets All the Credit and Retro Santa/Gingerbread Lane/Merry & Bright; more Christmas links to hoodies, men's shirts, funny page), FAQs 9 to 11 (price, couples). Build passes normal, 2026-12-02 (no 24.99, 0 ⟦), 2026-12-06 (no December 4, 0 ⟦); audit 0 errors; fal $0. Skipped /christmas-sweatshirts-for-women/ link (not verified indexable). Position unknown.
+- 2026-11-29 23:24 UTC director: LIVE. Read the collections.ts diff: 65 live count, [[ ]] prices and {{ }} cutoffs in title/meta/intro/FAQs, named lines spot-checked on live pages (200). Dec 2 and Dec 6 builds this run: 0 ⟦. Position unknown (no Search Console unattended).

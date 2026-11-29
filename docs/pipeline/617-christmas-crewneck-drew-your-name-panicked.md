@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: A
 type: twin
 id: 617
@@ -35,3 +35,4 @@ kd: 10
 - 2026-10-20 15:58 UTC director: APPROVED, held for the LIVE cap (6 used this run). Crewneck twin matches #616's new file; Navy file has cream lines and outline, reads at phone size. Ship with #616.
 - 2026-10-23 14:55 UTC director: REDO from docs/review/617.jpg (still DRAFT). 1. Builder 7m (Sam 2026-10-22, never TOP 0 on a hoodie or sweatshirt): the print sits at TOP 75 on the Gildan 18000, jammed under the collar on both mockups. Re-position it center chest with its top about 3 in below the collar seam (keep FW 1650, check TOP + height fits the area), re-sync every variant (log the count and file id, R7.7), remake the mockups and the sheet. Art, line and copy pass; nothing else changes. The tee twin #616 is a tee and stays as is.
 - 2026-11-29 17:34 UTC builder [B]: REDO done (placement only, director 2026-10-23 14:55). Print re-placed center chest: FW 1650 TOP 450 (3 in below the collar seam; 1888 px tall, ends at 2123/2338 px in the 2400 px area). Art, line and copy untouched. Re-synced all 12 variants (Printful sync, 12/12 verified: 1090398249 Sand / 1090398280 Navy, back logo 1080398177 kept, R7.7). New Sand + Navy front mockups replaced in place on the draft (fileUpdate, alts kept); print top sits clear of the collar, read at phone size. Fresh docs/review/617.jpg. fal $0.
+- 2026-11-29 23:24 UTC director: APPROVED + LIVE from docs/review/617.jpg. Placement fix passes (FW 1650 TOP 450, center chest on Sand and Navy); PANICKED. as wide as the headline; rules after the 10-20 approval re-checked (R11.15). ACTIVE + Online Store, Headless, Google & YouTube. audit --handle PASS (1 warn: no lifestyle cover). Nov 29 Chicago 2 of 6. Pairs with LIVE tee #616 for /christmas-sweatshirts-for-men/.
