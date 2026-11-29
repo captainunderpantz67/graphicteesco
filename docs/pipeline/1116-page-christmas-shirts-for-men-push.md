@@ -1,4 +1,4 @@
-status: BUILDING [B]
+status: REVIEW
 lane: A
 type: redo
 id: 1116
@@ -18,3 +18,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ---
 ## Log
 - 2026-11-28 23:30 UTC director: brief written, READY ($0). Never-pushed Christmas page, KD 10, live before its December peak; every never-pushed KD 36-50 page left is under 6 live (soccer mom 3, baseball mom 3, football mom 4, cropped graphic tees 5, half-zip 5).
+- 2026-11-29 13:50 UTC [B]: built. 26 ACTIVE confirmed (25 tees + 1 long sleeve, intro says so). collections.ts only: title/meta, [[ ]] prices and {{ }} order-by in intro, When to order and FAQs, new H2s (office party/white elephant linking Drew Your Name tee, which owns 'office christmas shirt', no phrase claim; more Christmas links to sweaters, hoodies, /funny-christmas-shirts/, all 200), FAQs 8 to 10 (price, order-by). Build passes normal, 2026-12-02 (no 24.99), 2026-12-06 (no December 4); audit 0 errors; fal $0.
