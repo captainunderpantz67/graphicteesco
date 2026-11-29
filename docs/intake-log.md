@@ -1,3 +1,5 @@
+RUNNING director since 2026-11-29 23:12 UTC
+
 2026-11-29 22:18 UTC — [B] built, REVIEW #1118 funny Christmas shirts hub page push (collections.ts only; 33 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, audit 0 errors, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1117, #1118). #1030 still needs Admin writes + Search Console; #1119 next run. Lock released.
 
 2026-11-29 21:58 UTC — [B] built, REVIEW #1117 women's Christmas shirts page push (collections.ts only; 65 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, audit 0 errors, fal $0, outside caps; 0 new products). 1 of 2 items; next #1118.
