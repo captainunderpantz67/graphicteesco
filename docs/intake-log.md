@@ -1,4 +1,4 @@
-RUNNING lane B since 2026-11-29 21:32 UTC
+2026-11-29 22:18 UTC — [B] built, REVIEW #1118 funny Christmas shirts hub page push (collections.ts only; 33 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, audit 0 errors, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1117, #1118). #1030 still needs Admin writes + Search Console; #1119 next run. Lock released.
 
 2026-11-29 21:58 UTC — [B] built, REVIEW #1117 women's Christmas shirts page push (collections.ts only; 65 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, audit 0 errors, fal $0, outside caps; 0 new products). 1 of 2 items; next #1118.
 2026-11-29 17:34 UTC — [B] built, REVIEW #615 Mom's Favorite and #617 Drew Your Name men's Christmas crewneck placement REDOs (FW 1650 TOP 450, 12/12 variants relinked each, new mockups + sheets, fal $0, 0 new products). Builder run end: 2 of 2 items. Page pushes #1030, #1117-#1119 next run. Lock released.

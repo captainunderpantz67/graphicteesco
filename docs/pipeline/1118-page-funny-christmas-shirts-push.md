@@ -1,4 +1,4 @@
-status: READY
+status: REVIEW
 lane: A
 type: redo
 id: 1118
@@ -18,3 +18,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ---
 ## Log
 - 2026-11-29 14:16 UTC director: brief written, READY ($0). Never-pushed Christmas hub with 33 live, before its December peak.
+- 2026-11-29 22:15 UTC [B]: built. 33 ACTIVE confirmed via Admin API (31 tees + 2 long sleeves); hoodie claims (Define Naughty, Light Show Manager) checked against /hoodies/christmas-hoodies/ in Shopify. collections.ts only: title/meta, intro with [[ ]] and {{ }} cutoff, sections For him / For her / Dog and cat people / Office party and white elephant / More Christmas shirts (all product links are live handles), When to order and price/sweatshirt FAQs in [[ ]] form, FAQs 4+2 to 8 (order-by cutoff, sizes, family, wash). Dropped the unverified 'up to 5XL'. Build passes normal, 2026-12-02 (no 24.99/34.99, 0 ⟦), 2026-12-06 (no December 4, 0 ⟦); audit 0 errors; fal $0. Position unknown.
