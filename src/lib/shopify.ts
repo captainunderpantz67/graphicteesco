@@ -5,7 +5,7 @@
 // so the site builds and previews. Sample products are flagged `sample: true`.
 
 import variantPhotos from '../data/variant-photos.json';
-import { reprice } from './price';
+import { reprice, beforeCutoff } from './price';
 const DOMAIN = import.meta.env.PUBLIC_SHOPIFY_STORE_DOMAIN as string | undefined;
 const TOKEN = import.meta.env.PUBLIC_SHOPIFY_STOREFRONT_TOKEN as string | undefined;
 const API_VERSION = '2026-01';
@@ -77,11 +77,22 @@ const honest = (p: RawProduct): Variant[] => p.variants.nodes.map((v) => honestP
 // prices ("each crewneck is $34.99"), and #1084 only repriced src/ copy. Run them through the same reprice() at build
 // time so the page, FAQPage schema and feed say the December price after the sale. Flat-price items keep their copy.
 const FLAT_HANDLE = /-(mug|ornament|socks|boxer-briefs|sweatpants|long-sleeve-tee|baby-bodysuit|aop-zip-hoodie|pump-cover)$|essentials/;
-const honestCopy = (p: RawProduct): RawProduct => FLAT_HANDLE.test(p.handle) || /pump[- ]cover/i.test(p.title) ? p : {
-  ...p,
-  description: reprice(p.description ?? ''),
-  descriptionHtml: reprice(p.descriptionHtml ?? ''),
-  seo: p.seo ? { title: p.seo.title ? reprice(p.seo.title) : p.seo.title, description: p.seo.description ? reprice(p.seo.description) : p.seo.description } : p.seo,
+// After the Christmas cutoff (Dec 5), product copy says "order by about December 8" in dozens of shapes. Swap each
+// whole sentence that makes that promise for one honest line, before reprice() runs (its clause rules are written for
+// src/ copy and leave fragments in product templates).
+const CUT_LINE = 'Ordering after December 4 may miss Christmas delivery.';
+const PROMISE = /\b(order|ordering)\b[^.]{0,60}?\bby (about |Friday, )?(December [48]|early December)\b/i;
+const cutText = (t: string) => t.split(/(?<!\bCo\.)(?<=[.!?])\s+(?=[A-Z])/).map((x) => (PROMISE.test(x) ? CUT_LINE : x)).join(' ').replace(new RegExp(`(${CUT_LINE.replace(/\./g, '\\.')} ?){2,}`, 'g'), CUT_LINE + ' ');
+const cutCopy = (s: string) => (beforeCutoff() || !s ? s : /</.test(s) ? s.replace(/>([^<]+)</g, (_m, t: string) => '>' + cutText(t) + '<') : cutText(s));
+const rp = (s: string) => reprice(cutCopy(s));
+const honestCopy = (p: RawProduct): RawProduct => {
+  const f = FLAT_HANDLE.test(p.handle) || /pump[- ]cover/i.test(p.title) ? cutCopy : rp;
+  return {
+    ...p,
+    description: f(p.description ?? ''),
+    descriptionHtml: f(p.descriptionHtml ?? ''),
+    seo: p.seo ? { title: p.seo.title ? f(p.seo.title) : p.seo.title, description: p.seo.description ? f(p.seo.description) : p.seo.description } : p.seo,
+  };
 };
 const flat = (raw: RawProduct): Product => { const p = honestCopy(raw); return { ...p, images: p.images.nodes, variants: honest(p), collections: p.collections.nodes.map((c) => c.handle) }; };
 
