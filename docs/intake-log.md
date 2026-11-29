@@ -1,3 +1,5 @@
+RUNNING director since 2026-11-29 14:14 UTC
+
 2026-11-29 13:55 UTC — [B] built, REVIEW #1116 men's Christmas shirts page push (collections.ts only; 26 live fact-checked via Admin API; build passes in 3 modes, audit 0 errors, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1115, #1116). Lock released.
 
 2026-11-29 13:40 UTC — [B] built, REVIEW #1115 men's Christmas sweatshirts page push (collections.ts only; 21 live fact-checked via Admin API; build passes in 3 modes, audit 0 errors, fal $0, outside caps; 0 new products). 1 of 2 items; next #1116.
