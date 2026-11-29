@@ -5,6 +5,7 @@
 // so the site builds and previews. Sample products are flagged `sample: true`.
 
 import variantPhotos from '../data/variant-photos.json';
+import { reprice } from './price';
 const DOMAIN = import.meta.env.PUBLIC_SHOPIFY_STORE_DOMAIN as string | undefined;
 const TOKEN = import.meta.env.PUBLIC_SHOPIFY_STOREFRONT_TOKEN as string | undefined;
 const API_VERSION = '2026-01';
@@ -72,7 +73,17 @@ const honestPhoto = (p: RawProduct, v: Variant): Variant => {
   return url ? { ...v, image: { url: v.image?.url.startsWith(url) ? v.image.url : url } } : { ...v, image: null, photoless: true };
 };
 const honest = (p: RawProduct): Variant[] => p.variants.nodes.map((v) => honestPhoto(p, honestPrice(p, v)));
-const flat = (p: RawProduct): Product => ({ ...p, images: p.images.nodes, variants: honest(p), collections: p.collections.nodes.map((c) => c.handle) });
+// Dec 1 price flip for Shopify copy (director 2026-11-29, R8.6/R9.3): product descriptions and SEO metas quote sale
+// prices ("each crewneck is $34.99"), and #1084 only repriced src/ copy. Run them through the same reprice() at build
+// time so the page, FAQPage schema and feed say the December price after the sale. Flat-price items keep their copy.
+const FLAT_HANDLE = /-(mug|ornament|socks|boxer-briefs|sweatpants|long-sleeve-tee|baby-bodysuit|aop-zip-hoodie|pump-cover)$|essentials/;
+const honestCopy = (p: RawProduct): RawProduct => FLAT_HANDLE.test(p.handle) || /pump[- ]cover/i.test(p.title) ? p : {
+  ...p,
+  description: reprice(p.description ?? ''),
+  descriptionHtml: reprice(p.descriptionHtml ?? ''),
+  seo: p.seo ? { title: p.seo.title ? reprice(p.seo.title) : p.seo.title, description: p.seo.description ? reprice(p.seo.description) : p.seo.description } : p.seo,
+};
+const flat = (raw: RawProduct): Product => { const p = honestCopy(raw); return { ...p, images: p.images.nodes, variants: honest(p), collections: p.collections.nodes.map((c) => c.handle) }; };
 
 export async function getCollectionProducts(handle: string, first = 48): Promise<Product[]> {
   if (!shopifyConnected) return sampleProducts(handle);
