@@ -1,3 +1,5 @@
+RUNNING lane B since 2026-11-30 21:29 UTC
+
 2026-11-30 UTC — [B] built, REVIEW #1124 camo sweatshirts page push (collections.ts only; 5 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1121, #1124). Next: #1123 price flip from 2026-12-01 06:00 UTC, then #1030. Lock released.
 
 2026-11-30 UTC — [B] built, REVIEW #1121 embroidered sweatshirts page push (collections.ts only; 28 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, fal $0, outside caps; 0 new products, 0 of 6 today). Run end: 1 of 2 items; #1123 price flip not before 2026-12-01 06:00 UTC; next READY #1124, #1030. Lock released.
