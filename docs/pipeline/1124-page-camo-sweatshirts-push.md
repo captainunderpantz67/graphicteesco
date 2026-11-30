@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: B
 type: redo
 id: 1124
@@ -19,3 +19,4 @@ Done when: astro build passes in normal and PRICE_DATE=2026-12-06 modes, 0 ⟦, 
 ## Log
 - 2026-11-30 14:45 UTC director: brief written, READY ($0). Never-pushed KD 26 camo spoke, 5 live, before the gift peak.
 - 2026-11-30 UTC [B] built, REVIEW: collections.ts camo-sweatshirts entry rewritten (5 live: 2 women's, 3 men's, sizes 2XS-6XL via Admin API; RankHero 2026-10-17 source; 'soft pinks' dropped; 9 FAQs; links curl 200 indexable; price in [[ ]] form so Dec build says $61.99; build passes normal/Dec2/Dec6, 0 ⟦). fal $0.
+- 2026-11-30 23:25 UTC director: APPROVED, LIVE. 5 live, 2XS-6XL, $56.99 now, fabric 9.7 oz 90/10 matches the product spec; every link 200. Position unknown.
