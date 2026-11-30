@@ -1,4 +1,4 @@
-RUNNING lane B since 2026-11-30 21:29 UTC
+2026-11-30 21:40 UTC — [B] Builder run end: 0 of 2 items built. #1123 price flip not before 2026-12-01 06:00 UTC; #1030 step 2 (42 Christmas hoodie description back-links) blocked: needs a Shopify Admin API token (MCP can't append to full descriptions in bulk), steps 4/5 need Search Console; logged in the item. 0 new products (0 of 6 today). Lock released.
 
 2026-11-30 UTC — [B] built, REVIEW #1124 camo sweatshirts page push (collections.ts only; 5 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, fal $0, outside caps; 0 new products). Builder run end: 2 of 2 items (#1121, #1124). Next: #1123 price flip from 2026-12-01 06:00 UTC, then #1030. Lock released.
 
