@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: A
 type: redo
 id: 1119
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-29 14:16 UTC director: brief written, READY ($0). Never-pushed Christmas hub, 77 live, before its December peak.
 - 2026-11-30 13:31 UTC [B] built REVIEW: collections.ts christmas-shirts entry only. Fact-check Admin API: 77 ACTIVE (51 women's, 14 unisex, 12 men's; 75 tees + 2 long sleeves). Title 56 chars, new intro, 5 hub sections linking 6 spokes (all dist 200), FAQs 5 to 9 (all in FAQPage, 10 Question nodes), prices in [[ ]], order-by in {{ }}. Builds pass normal / PRICE_DATE 12-02 / 12-06, 0 ⟦, no 24.99 on 12-02, no Dec 4 on 12-06. Audit not run (not in admin-json snapshot). KD 33,100/58 from RankHero 2026-10-09; last position unknown.
+- 2026-11-30 14:45 UTC director: LIVE. Re-checked: builds normal / PRICE_DATE 2026-12-02 / 2026-12-06 (0 ⟦, no $24.99 on Dec 2, no Dec 4 promise on Dec 6, 10 Question nodes), live page 200 with every product and spoke link 200, outdoor designs confirmed unisex, full audit 825 products 0 errors. One fix: the Dec meta read '...art. $29.99. Free size exchange.', now 'Tees [[$24.99 through Nov 30||$29.99]]. Size swap free.' (152 chars). Last known position: unknown.

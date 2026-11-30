@@ -1,4 +1,4 @@
-status: REVIEW
+status: LIVE
 lane: C
 type: redo
 id: 1122
@@ -19,3 +19,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ## Log
 - 2026-11-29 23:26 UTC director: brief written, READY ($0). Never-pushed KD 42 page with 12 in the grid (9 hoodies) before the gift peak; card order (2) lists women's cat as a thin niche on a big search.
 - 2026-11-30 13:32 UTC [B] built REVIEW: collections.ts cat-hoodies entry only. Shopify: removed tag cat-hoodies from mens-cat-dad-cant-cats-on-me-graphic-tee, womens-christmas-cat-allegedly-graphic-tee, womens-embroidered-purrsonal-space-cat-crewneck-sweatshirt (other tags kept); grid now 9 ACTIVE hoodies (5 pullover, 1 cropped, 1 embroidered, 2 embroidered zip). Title 49 chars, new intro, For cat moms/dads, Christmas cat hoodies, blank-comparison sections, 9 FAQs in FAQPage. Builds pass normal/12-02/12-06, 0 ⟦, no 39.99 on 12-02, no Dec 4 on 12-06. Audit not run (no admin-json). Source cat hoodie 14,800/42 RankHero 2026-10-18; last position unknown.
+- 2026-11-30 14:45 UTC director: LIVE. Re-checked in Shopify: 9 ACTIVE hoodies, prices (39.99 pullovers, 44.99 cropped + embroidered, 57.99 zips), colors and sizes match the copy; Dec build bumps them to 44.99 / 49.99 / 62.99 (price.ts table). Links 200, full audit 0 errors. One fix (R8.6): the cat-hair FAQ called Storm a light shade; now light Sand, Light Pink, Ash / mid-grey Storm, Dark Heather / dark Navy, Black, Dark Chocolate, Forest Green. Last known position: unknown.

@@ -1,4 +1,4 @@
-# Cohesion audit — 2026-11-29 23:43 UTC
+# Cohesion audit — 2026-11-30 14:16 UTC
 
 825 live products checked · **0 errors** · 538 warnings · 500 products with findings
 
