@@ -1,4 +1,4 @@
-status: READY
+status: REVIEW
 lane: B
 type: redo
 id: 1121
@@ -18,3 +18,4 @@ Done when: astro build passes in normal, PRICE_DATE=2026-12-02 and PRICE_DATE=20
 ---
 ## Log
 - 2026-11-29 23:26 UTC director: brief written, READY ($0). Never-pushed style hub with 28 live before its December peak; all Christmas pages are now pushed (#1115-#1119).
+- 2026-11-30 UTC [B] built, REVIEW: collections.ts embroidered-sweatshirts entry rewritten (28 live: 14 crewnecks, 12 hoodies, 2 cropped; Admin API 2026-11-30; volume/KD source RankHero 2026-10-16; 9 FAQs; links curl 200 and indexable; build passes normal/Dec2/Dec6, 0 ⟦; Dec 6 drops order-by). Position unknown. fal $0.
