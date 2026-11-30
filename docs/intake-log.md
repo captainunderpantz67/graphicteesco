@@ -1,3 +1,5 @@
+RUNNING director since 2026-11-30 14:12 UTC
+
 2026-11-30 UTC — [B] built, REVIEW #1122 cat hoodies page push (collections.ts + 3 Shopify tag removals, 9 hoodies live; build passes in 3 modes, 0 ⟦, fal $0, outside caps; 0 new products, 0 of 6 today). Builder run end: 2 of 2 items (#1119, #1122). Next READY: #1121. Lock released.
 
 2026-11-30 UTC — [B] built, REVIEW #1119 christmas-shirts hub page push (collections.ts only; 77 live fact-checked via Admin API; build passes in 3 modes, 0 ⟦, fal $0, outside caps; 0 new products, 0 of 6 today). Builder run end: 1 of 2 items; next READY items are #1121/#1122 page pushes, left for the next run. Lock released.
