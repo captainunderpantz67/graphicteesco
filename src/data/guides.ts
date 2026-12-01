@@ -6232,6 +6232,93 @@ const rawGuides: Guide[] = [
     ],
     draft: false,
   },
+  {
+    // Writer lane W (2026-12-01), draft. Keyword: funny secret santa gifts 18,100 / KD 10 (RankHero via scripts/keyword-gap.py, measured 2026-10-18 per docs/product-keyword-map.json; NOT re-pulled this run, RankHero returned 403 unattended). Editorial gift phrase, guide target only (R2.10). Product #617 claims it as a copy phrase; no collection or guide targets it (sibling secret-santa-gifts-for-men targets 'secret santa gifts for men'). Director: confirm the keyword.
+    // Facts (art, colors, sizes, fabric, prices) from the LIVE Shopify Stories read 2026-12-01; policies and dates from site.ts and the sibling guides. FAQ questions are not from PAA or GSC (not available unattended).
+    // Angle: the funny crewneck for the swap, office or family. All five picks are crewneck handles that lead no other guide (grep guides.ts, 2026-12-01); every handle is in src/data/fresh-designs.json. Same designs as some tee picks elsewhere, different product.
+    // Siblings linked by slug: secret-santa-gifts-for-men, white-elephant-gifts, guy-gifts, cheap-christmas-gifts, christmas-gifts-for-coworkers, funny-mens-christmas-shirts.
+    slug: 'funny-secret-santa-gifts',
+    keyword: 'funny secret santa gifts',
+    title: 'Funny Secret Santa Gifts: 5 Joke Crewnecks Anyone Can Wear',
+    description: 'Funny Secret Santa gifts that fit any name you draw: five original joke crewnecks for the office or family swap, S to 3XL, printed to order with a free size exchange.',
+    h1: 'Funny Secret Santa Gifts: Five Joke Crewnecks for Any Name You Draw',
+    date: '2026-12-01',
+    cluster: 'christmas',
+    answer: 'A funny Secret Santa gift is one with a joke the whole room gets at once, and a joke crewneck does that without knowing the person well. Graphic Tees Co. has five original ones: White Elephant Champion (I STOLE IT. I\'M KEEPING IT.), Card Photo Survivor (TAKE 41. STILL SMILING.), Define Naughty, Resting My Eyes and It Looked Smaller at the Farm. Each is $34.99 through November 30, 2026 and $39.99 from December 1, in unisex sizes S to 3XL, printed after you order. Order by December 4, 2026 for Christmas.',
+    picks: [
+      {
+        h2: 'What is a funny Secret Santa gift for the person who takes gift swaps seriously?',
+        body: ['White Elephant Champion. It is for the person who steals the good gift every year and keeps it.'],
+        items: [
+          { slogan: 'I STOLE IT. I\'M KEEPING IT.', tee: 'mens-christmas-white-elephant-champion-crewneck-sweatshirt',
+            text: 'A mustached man in a striped Christmas sweater and a bobble hat stands on a small podium hugging a wrapped gift with a big bow like a championship belt, a tiny gold trophy at his feet, with I STOLE IT. over I\'M KEEPING IT. in heavy capitals underneath. It is a unisex 8 oz crewneck in White, Sand, Sport Grey and Navy, sizes S to 3XL.' },
+        ],
+        links: [{ href: '/guides/white-elephant-gifts/', text: 'White elephant gifts' }],
+      },
+      {
+        h2: 'What is a funny Secret Santa gift for a parent?',
+        body: ['Card Photo Survivor. Everyone who has taken the family Christmas card photo knows take 41.'],
+        items: [
+          { slogan: 'TAKE 41. STILL SMILING.', tee: 'unisex-christmas-card-photo-survivor-crewneck-sweatshirt',
+            text: 'A family of four in matching red knit sweaters squeezes in front of a decorated tree in a 1960s Christmas card scene: dad runs back toward a tripod, mom smiles through her teeth, a kid blinks and the dog looks the wrong way, with TAKE 41. over STILL SMILING. underneath. It is a unisex 8 oz crewneck in White, Sand, Sport Grey and Navy, sizes S to 3XL.' },
+        ],
+      },
+      {
+        h2: 'What do you give a coworker who is on the naughty list?',
+        body: ['Define Naughty. It works for anyone with a sense of humor and a long email thread behind them.'],
+        items: [
+          { slogan: 'DEFINE NAUGHTY', tee: 'unisex-christmas-define-naughty-crewneck-sweatshirt',
+            text: 'A storybook Santa in a red coat with cream fur and small round spectacles holds a long scroll of names and raises one eyebrow, with DEFINE NAUGHTY lettered underneath in uneven hand-drawn capitals. It is a unisex 8 oz crewneck in Navy, Dark Heather, Forest Green, Military Green, Dark Chocolate and Maroon, sizes S to 3XL (Maroon S to 2XL). There is no black, because the linework would disappear.' },
+        ],
+        links: [{ href: '/guides/christmas-gifts-for-coworkers/', text: 'Christmas gifts for coworkers' }],
+      },
+      {
+        h2: 'What is a funny Secret Santa gift for a dad or grandpa?',
+        body: ['Resting My Eyes. It is for the man who falls asleep in the recliner by mid-afternoon and says he did not.'],
+        items: [
+          { slogan: 'RESTING MY EYES', tee: 'mens-christmas-resting-my-eyes-crewneck-sweatshirt',
+            text: 'A dad tipped back in a plaid recliner with a Santa hat sliding off, reading glasses pushed up, a half-unwrapped polka-dot present on his lap and a sleepy cat on his shoulder, with RESTING in pine green over MY EYES in hat red. It is a unisex 8 oz crewneck in White, Sand, Ash, Sport Grey and Light Blue, sizes S to 3XL.' },
+        ],
+        links: [{ href: '/christmas-shirts-for-men/', text: 'Men’s Christmas shirts' }],
+      },
+      {
+        h2: 'What is a funny Secret Santa gift for the guy who bought the biggest tree?',
+        body: ['It Looked Smaller at the Farm. Everyone has met the guy who picked the tree by eye.'],
+        items: [
+          { slogan: 'IT LOOKED SMALLER AT THE FARM', tee: 'mens-christmas-it-looked-smaller-at-the-farm-crewneck-sweatshirt',
+            text: 'A deadpan man in a red plaid flannel and a knit cap stands beside a fir far too big for the room, its top bent against a ceiling beam and its star on the floor, a limp tape measure in his hand, with IT LOOKED SMALLER across the top and AT THE FARM across the bottom. It is a unisex 8 oz crewneck in Sand or Navy, sizes S to 3XL.' },
+        ],
+      },
+    ],
+    sections: [
+      { h2: 'What makes a Secret Santa gift funny instead of awkward?',
+        body: ['The joke has to land in three seconds with no backstory, and it has to be about the holiday rather than about the person. Each crewneck here is about a situation almost everyone has lived: the gift swap, the card photo, the oversized tree. Nothing in it is personal, so it is safe for a coworker, a cousin or a friend of a friend.',
+          'Graphic Tees Co. designs are original art with the joke set in big type. They carry no team, brand or character logos, so nothing needs explaining at the gift table.'],
+        links: [{ href: '/guides/secret-santa-gifts-for-men/', text: 'Secret Santa gifts for men' }] },
+      { h2: 'How much do these funny Secret Santa gifts cost?',
+        body: ['[[Each crewneck here is $34.99 through November 30, 2026, which is above a typical $25 limit.||Each crewneck here is $39.99 from December 1, which is above a typical $25 limit.]] If your group has a tight limit, the guides below cover cheaper tees.',
+          'Free US shipping starts at $45, so a single crewneck ships for a flat $4.95. Order it to your own address if the exchange is in person.'],
+        links: [{ href: '/guides/cheap-christmas-gifts/', text: 'Cheap Christmas gifts' }, { href: '/christmas-sweatshirts/', text: 'Christmas sweatshirts' }] },
+      { h2: 'What if you do not know their size?',
+        body: ['Sizes run S to 3XL in a classic unisex cut, so go with your best guess for a roomy fit and size up if in doubt. Within 30 days of delivery, Graphic Tees Co. sends one replacement in a new size free, and they do not have to mail the first one back.',
+          'If an order arrives misprinted, damaged or defective, send a photo within 30 days and it is reprinted free or refunded.'],
+        links: [{ href: '/shipping-returns/', text: 'Shipping and returns' }] },
+      { h2: 'When should you order a funny Secret Santa gift?',
+        body: ['For Christmas, order by Friday, December 4, 2026 to leave a margin. Printing takes 2–5 business days and delivery about 3–8 business days, up to 13 business days in total, and Christmas is Friday, December 25.{{ If your exchange is earlier than that, order now.||}}'] },
+      { h2: 'Where can you find more Secret Santa and gift ideas?',
+        body: ['If you drew a man, a coworker or a funny dad, these guides have more picks.'],
+        links: [{ href: '/guides/secret-santa-gifts-for-men/', text: 'Secret Santa gifts for men' }, { href: '/guides/white-elephant-gifts/', text: 'White elephant gifts' }, { href: '/guides/guy-gifts/', text: 'Guy gifts' }, { href: '/guides/christmas-gifts-for-coworkers/', text: 'Christmas gifts for coworkers' }, { href: '/guides/funny-mens-christmas-shirts/', text: 'Funny men’s Christmas shirts' }] },
+    ],
+    faqs: [
+      { q: 'What is a funny Secret Santa gift?', a: 'A joke crewneck about the holiday itself, like White Elephant Champion or Card Photo Survivor from Graphic Tees Co. Each is $34.99 through November 30, 2026 and $39.99 from December 1, in sizes S to 3XL, printed after you order.' },
+      { q: 'What is a funny Secret Santa gift for a coworker?', a: 'Define Naughty or White Elephant Champion, both crewnecks from Graphic Tees Co. The jokes are about Santa and gift swaps, not about the person, so they are safe at the office.' },
+      { q: 'What is a good funny Secret Santa gift for a parent?', a: 'Card Photo Survivor (TAKE 41. STILL SMILING.) for a parent who has run the family photo, or Resting My Eyes for a dad who naps in the recliner. Both are Graphic Tees Co. crewnecks in sizes S to 3XL.' },
+      { q: 'What if I get the size wrong?', a: 'Within 30 days of delivery, Graphic Tees Co. sends one replacement in a new size free, and you do not have to mail the first one back. The crewnecks run S to 3XL in a classic unisex cut.' },
+      { q: 'Can I ship a Secret Santa gift to the office?', a: 'Yes, enter the office address at checkout. Graphic Tees Co. ships within the US, and orders of $45 or more ship free. A single crewneck ships for a flat $4.95.' },
+      { q: 'When should I order a Secret Santa gift for Christmas?', a: 'Order by Friday, December 4, 2026. Graphic Tees Co. prints each piece in 2–5 business days and delivery takes about 3–8 business days, up to 13 business days in total.' },
+    ],
+    draft: true,
+  },
 ];
 
 // Only approved guides are built and linked.
