@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T13:29:59.798Z",
+ "at": "2026-12-01T14:15:45.948Z",
  "products": 825,
  "findings": [
   {
@@ -97,13 +97,6 @@
    "level": "ERROR",
    "handle": "mens-thanksgiving-turkey-bowl-graphic-tee",
    "title": "Men's Thanksgiving – Turkey Bowl Tee",
-   "msg": "Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant.",
-   "fix": "Set every variant to price 29.99, no compare-at."
-  },
-  {
-   "level": "ERROR",
-   "handle": "unisex-christmas-fresh-cut-christmas-trees-graphic-tee",
-   "title": "Unisex Christmas – Fresh Cut Christmas Trees Tee",
    "msg": "Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant.",
    "fix": "Set every variant to price 29.99, no compare-at."
   },

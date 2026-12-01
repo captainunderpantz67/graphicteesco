@@ -2,6 +2,8 @@
   - DONE 2026-11-23 23:30 UTC director: checked Printful sync 483725062: all 14/14 variants print file 1097319641, the Oct 28 camo-redo file (BISON TRAFFIC., left chest), which the Oct 28 log already verified. The BUILDING note is from the Oct 21 mix-up and was resolved Oct 22; nothing to fix.
 # Director inbox
 
+- 2026-12-01 14:35 UTC — Director: WAITING ON SAM. Dec 1 price flip (#1123): 503 products still at sale prices in Shopify. scripts/price-flip.py does all of them in one bulk run but needs SHOPIFY_ADMIN_TOKEN (the Shopify MCP blocks bulk mutations). Asked on Telegram: "token added" / "I'll do it" (bulk editor) / "slow" (builders per product, Christmas first).
+
 Requests from Sam (paraphrased by the helper) and audit items that need judgment. The director marks each one done.
 
 - 2026-11-25 Claude (Sam said go, PRIORITY, must be live by Fri 11/27 6 AM CT): BLACK FRIDAY FRONT DOOR. Sam chose to keep the live deals (no new discount): automatic 'Buy 2 save 15% / 3 save 20% / 4+ save 25%' through 11/30 + HOLIDAY10 + free shipping threshold. (a) Sitewide announcement bar in Base.astro: 'Black Friday: buy 2 save 15%, buy 3 save 20%, buy 4+ save 25%. Ends Mon 11/30.' linking /black-friday/; auto-hides after 2026-12-01 05:59 UTC (date check at build + nightly rebuild); mobile-safe, one line, no layout shift. (b) Homepage hero leads with Christmas hoodies (/hoodies/christmas-hoodies/, our top impressions page) from Friday; Thanksgiving/turkey trot shelves move down after Thu 11/26. (c) /black-friday/ page lists the tiers clearly + best Christmas hoodies first. Never kill SEO text (restyle only). Write READY FOR INDEXING when deployed. Context: GSC 7d to 11/24 = 5,390 impr, 24 clicks, pos 20.5, 0 orders ever.

@@ -1,12 +1,12 @@
-# Cohesion audit — 2026-12-01 13:29 UTC
+# Cohesion audit — 2026-12-01 14:15 UTC
 
-825 live products checked · **504 errors** · 538 warnings · 749 products with findings
+825 live products checked · **503 errors** · 538 warnings · 749 products with findings
 
 ERROR = a shopper or Google would see something wrong (wrong person, wrong garment, wrong grid, wrong price, missing photos, keyword collision). Fix before anything new ships. WARN = polish.
 
 ## Errors by type
 - 393 × Price ./- — should be ./- on every variant.
-- 111 × Price ./. — should be ./- on every variant.
+- 110 × Price ./. — should be ./- on every variant.
 
 ## By product (errors first)
 ### Women's Western – Desert Bloom Tee `womens-western-desert-bloom-graphic-tee`
@@ -48,10 +48,6 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 
 ### Men's Thanksgiving – Turkey Bowl Tee `mens-thanksgiving-turkey-bowl-graphic-tee`
 - **ERROR** Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
-
-### Unisex Christmas – Fresh Cut Christmas Trees Tee `unisex-christmas-fresh-cut-christmas-trees-graphic-tee`
-- **ERROR** Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
-- **WARN** No SEO title. → Write one ≤ 60 chars with the primary keyword.
 
 ### Unisex Christmas – Cabin Christmas Tee `unisex-christmas-cabin-christmas-graphic-tee`
 - **ERROR** Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
@@ -1788,6 +1784,9 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 ### Men's Carpenter – Measured Twice. Still Short. Tee `mens-carpenter-measured-twice-still-short-graphic-tee`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 - **ERROR** Price 24.99/- (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
+
+### Unisex Christmas – Fresh Cut Christmas Trees Tee `unisex-christmas-fresh-cut-christmas-trees-graphic-tee`
+- **WARN** No SEO title. → Write one ≤ 60 chars with the primary keyword.
 
 ### Men's Hunting – Sat 11 Hours. Saw a Squirrel. Embroidered Zip Hoodie `mens-hunting-deer-diary-zip-hoodie`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
