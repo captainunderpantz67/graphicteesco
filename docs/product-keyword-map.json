@@ -9325,8 +9325,7 @@
   },
   "mens-christmas-drew-your-name-panicked-crewneck-sweatshirt": {
    "claimed": [
-    "office christmas sweatshirt",
-    "funny secret santa gifts"
+    "office christmas sweatshirt"
    ],
    "gaps_measured": [
     {
@@ -9340,7 +9339,8 @@
      "kd": 10
     }
    ],
-   "measured": "2026-10-18"
+   "measured": "2026-10-18",
+   "note": "2026-12-01 director: 'funny secret santa gifts' moved to guide /guides/funny-secret-santa-gifts/ (#1128, R2.8/R2.10: gift phrase, the guide owns it)"
   },
   "womens-christmas-santa-gets-all-the-credit-graphic-tee": {
    "claimed": [

@@ -1,5 +1,5 @@
 ---
-status: REVIEW
+status: LIVE
 lane: W
 type: article
 cluster: christmas
@@ -17,3 +17,4 @@ slug: funny-secret-santa-gifts
 - `npx astro build`: passes (drafts are not built).
 ## Log
 - 2026-12-01 UTC writer: drafted.
+- 2026-12-01 23:20 UTC director: LIVE (draft line removed). Keyword confirmed: funny secret santa gifts 18,100 / KD 10 is a gift phrase, so a guide is its right owner (R2.10); moved it off #617's claimed list in docs/product-keyword-map.json so only this page claims it (R2.8). Picks checked on the Storefront API: all 5 for sale, colors and S-3XL sizes match the copy. Fixed before LIVE (R8.6): (1) a single crewneck under $45 ships for $8.79, not $4.95 (/shipping-returns/), 2 places; (2) plain '$39.99 from December 1' prose was raised to $44.99 by price.ts in the December build, so the 3 price lines are now [[sale||December]] pairs (Dec build reads $39.99, 0 sale prices); (3) the 3 order-by-Dec-4 sentences wrapped in {{before||after}} (PRICE_DATE=2026-12-06 build reads 'Ordering after December 4 may miss Christmas delivery.'). Builds pass in both modes, 0 leftover markers, FAQPage present, in the sitemap; all 5 product and 6 sibling-guide links 200. Article 1 of 2 for Dec 1 Chicago.

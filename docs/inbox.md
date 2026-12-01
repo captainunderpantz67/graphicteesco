@@ -2,6 +2,8 @@
   - DONE 2026-11-23 23:30 UTC director: checked Printful sync 483725062: all 14/14 variants print file 1097319641, the Oct 28 camo-redo file (BISON TRAFFIC., left chest), which the Oct 28 log already verified. The BUILDING note is from the Oct 21 mix-up and was resolved Oct 22; nothing to fix.
 # Director inbox
 
+- 2026-12-01 23:20 UTC — Director: WAITING ON SAM. The Shopify MCP connection now answers 'sign in again' for cloud runs, so no run can write to Shopify (the #1123 price flip, publishing, new products). Builders: check one MCP call first; if it fails, do $0 repo work only. Asked on Telegram: 'reconnected' / 'token added' / 'I will do it'.
+
 - 2026-12-01 14:35 UTC — Director: WAITING ON SAM. Dec 1 price flip (#1123): 503 products still at sale prices in Shopify. scripts/price-flip.py does all of them in one bulk run but needs SHOPIFY_ADMIN_TOKEN (the Shopify MCP blocks bulk mutations). Asked on Telegram: "token added" / "I'll do it" (bulk editor) / "slow" (builders per product, Christmas first).
 
 Requests from Sam (paraphrased by the helper) and audit items that need judgment. The director marks each one done.
