@@ -1,17 +1,14 @@
-# Cohesion audit — 2026-12-01 14:44 UTC
+# Cohesion audit — 2026-12-01 23:43 UTC
 
-825 live products checked · **503 errors** · 538 warnings · 749 products with findings
+825 live products checked · **500 errors** · 538 warnings · 748 products with findings
 
 ERROR = a shopper or Google would see something wrong (wrong person, wrong garment, wrong grid, wrong price, missing photos, keyword collision). Fix before anything new ships. WARN = polish.
 
 ## Errors by type
-- 393 × Price ./- — should be ./- on every variant.
-- 110 × Price ./. — should be ./- on every variant.
+- 391 × Price ./- — should be ./- on every variant.
+- 109 × Price ./. — should be ./- on every variant.
 
 ## By product (errors first)
-### Women's Western – Desert Bloom Tee `womens-western-desert-bloom-graphic-tee`
-- **ERROR** Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
-
 ### Men's Gym – Plate Club Tee `mens-gym-plate-club-graphic-tee`
 - **ERROR** Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
 
@@ -1378,10 +1375,6 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 - **ERROR** Price 49.99/- (price/compare-at) — should be 54.99/- on every variant. → Set every variant to price 54.99, no compare-at.
 
-### Men's Christmas – Bulking Season Oversized Hoodie `mens-christmas-bulking-season-oversized-hoodie`
-- **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
-- **ERROR** Price 54.99/- (price/compare-at) — should be 59.99/- on every variant. → Set every variant to price 59.99, no compare-at.
-
 ### Men's Cat Dad – Can't, Cat's on Me Tee `mens-cat-dad-cant-cats-on-me-graphic-tee`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 - **ERROR** Price 24.99/- (price/compare-at) — should be 29.99/- on every variant. → Set every variant to price 29.99, no compare-at.
@@ -1432,10 +1425,6 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 ### Women's Gym – Lift Heavy. Reply Later. Cropped Hoodie `womens-gym-lift-heavy-reply-later-cropped-hoodie`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 - **ERROR** Price 44.99/- (price/compare-at) — should be 49.99/- on every variant. → Set every variant to price 49.99, no compare-at.
-
-### Men's Christmas – It Looked Smaller at the Farm Oversized Hoodie `mens-christmas-it-looked-smaller-at-the-farm-oversized-hoodie`
-- **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
-- **ERROR** Price 54.99/- (price/compare-at) — should be 59.99/- on every variant. → Set every variant to price 59.99, no compare-at.
 
 ### Men's Gym – Rack Your Weights. Respectfully. Oversized Hoodie `mens-gym-rack-your-weights-respectfully-oversized-hoodie`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
@@ -2035,6 +2024,9 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 ### Women's Cat – Not My Turn With the Brain Cell Embroidered Zip Hoodie `womens-cat-not-my-turn-with-the-brain-cell-zip-hoodie`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
+### Men's Christmas – Bulking Season Oversized Hoodie `mens-christmas-bulking-season-oversized-hoodie`
+- **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
+
 ### Women's Cat – Making Biscuits Hoodie `womens-cat-making-biscuits-hoodie`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
@@ -2069,6 +2061,9 @@ ERROR = a shopper or Google would see something wrong (wrong person, wrong garme
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
 ### Women's Fishing – Out-Fished Him. Again. Embroidered Zip Hoodie `womens-fishing-out-fished-him-again-zip-hoodie`
+- **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
+
+### Men's Christmas – It Looked Smaller at the Farm Oversized Hoodie `mens-christmas-it-looked-smaller-at-the-farm-oversized-hoodie`
 - **WARN** No lifestyle cover photo. → Generate one (fal) in the product's world and add it to covers.ts.
 
 ### Men's Golf – I Play Army Golf Embroidered Zip Hoodie `mens-golf-i-play-army-golf-zip-hoodie`

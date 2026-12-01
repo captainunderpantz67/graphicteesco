@@ -1,14 +1,7 @@
 {
- "at": "2026-12-01T14:44:27.001Z",
+ "at": "2026-12-01T23:43:49.023Z",
  "products": 825,
  "findings": [
-  {
-   "level": "ERROR",
-   "handle": "womens-western-desert-bloom-graphic-tee",
-   "title": "Women's Western – Desert Bloom Tee",
-   "msg": "Price 24.99/29.99 (price/compare-at) — should be 29.99/- on every variant.",
-   "fix": "Set every variant to price 29.99, no compare-at."
-  },
   {
    "level": "ERROR",
    "handle": "mens-gym-plate-club-graphic-tee",
@@ -4623,13 +4616,6 @@
    "fix": "Generate one (fal) in the product's world and add it to covers.ts."
   },
   {
-   "level": "ERROR",
-   "handle": "mens-christmas-bulking-season-oversized-hoodie",
-   "title": "Men's Christmas – Bulking Season Oversized Hoodie",
-   "msg": "Price 54.99/- (price/compare-at) — should be 59.99/- on every variant.",
-   "fix": "Set every variant to price 59.99, no compare-at."
-  },
-  {
    "level": "WARN",
    "handle": "womens-cat-making-biscuits-hoodie",
    "title": "Women's Cat – Making Biscuits Hoodie",
@@ -4894,13 +4880,6 @@
    "title": "Men's Christmas – It Looked Smaller at the Farm Oversized Hoodie",
    "msg": "No lifestyle cover photo.",
    "fix": "Generate one (fal) in the product's world and add it to covers.ts."
-  },
-  {
-   "level": "ERROR",
-   "handle": "mens-christmas-it-looked-smaller-at-the-farm-oversized-hoodie",
-   "title": "Men's Christmas – It Looked Smaller at the Farm Oversized Hoodie",
-   "msg": "Price 54.99/- (price/compare-at) — should be 59.99/- on every variant.",
-   "fix": "Set every variant to price 59.99, no compare-at."
   },
   {
    "level": "WARN",
