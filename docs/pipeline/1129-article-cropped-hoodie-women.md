@@ -1,5 +1,5 @@
 ---
-status: REVIEW
+status: LIVE
 lane: W
 type: article
 cluster: cropped
@@ -18,3 +18,4 @@ slug: cropped-hoodie-women
 - `npx astro build`: passes (170 pages; drafts are not built).
 ## Log
 - 2026-12-02 UTC writer: drafted.
+- 2026-12-02 23:30 UTC director: LIVE (draft line removed). Keyword confirmed: cropped hoodie women 18,100 / KD 10 (2026-10-18, not re-pulled: keyword-gap.py returns null unattended) is close to a head term, so a guide owns it rather than one product (R8.8); moved off womens-bookish-plot-twist-cropped-hoodie's claim in docs/product-keyword-map.json (R2.8), that product needs its own long-tail when RankHero answers. Picks checked on the live pages: all 5 return 200, slogans and colors (Black/Storm; floral Black/Military Green) match. Fixed before LIVE (R8.6): 'one hoodie is a dollar short' of free shipping is false in December ($49.99 regular) and here at all; removed in this guide and in the live black-cropped-hoodie and gym-cropped-hoodie guides (same sentence). Builds pass normal (Dec 2: $49.99, order-by-Dec-4 line) and PRICE_DATE=2026-12-06 (after line, only $49.99), 0 leftover markers, FAQPage present, in the sitemap; all 14 linked pages 200. Article 1 of 2 for Dec 2 Chicago.

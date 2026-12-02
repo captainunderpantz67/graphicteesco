@@ -4610,9 +4610,8 @@
    }
   },
   "womens-bookish-plot-twist-cropped-hoodie": {
-   "claimed": [
-    "cropped hoodie women"
-   ],
+   "note": "2026-12-02 director: 'cropped hoodie women' (18,100 / KD 10, near-head term, R8.8) moved to guide /guides/cropped-hoodie-women/ (#1129, R2.8). Needs its own measured design long-tail once keyword-gap.py returns data.",
+   "claimed": [],
    "gaps_measured": [
     {
      "phrase": "cropped hoodie women",

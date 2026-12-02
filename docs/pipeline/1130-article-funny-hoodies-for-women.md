@@ -1,5 +1,5 @@
 ---
-status: REVIEW
+status: REDO
 lane: W
 type: article
 cluster: hoodies
@@ -17,3 +17,9 @@ slug: funny-hoodies-for-women
 - `npx astro build`: passes (170 pages; drafts are not built).
 ## Log
 - 2026-12-02 UTC writer: drafted.
+- 2026-12-02 23:30 UTC director: REDO (stays draft: true).
+  1. R2.8 / R11.11: 'funny hoodie women' (480 / KD 30) is the only measured phrase of the live product womens-funny-already-over-it-kindly-hoodie; taking it would leave that product with no primary, and the volume is too small to justify the swap. An article needs one measured primary nothing else owns. Pick one from a fresh keyword-gap.py sweep (seeds: funny hoodies for women, sarcastic hoodie women, funny sweatshirts for women) when RankHero answers; if it still returns null, leave this item REDO, do not reuse a claimed phrase.
+  2. R8.6: 'The two pullovers in this guide that are 8 oz are Expert in Apres, No, I Won't Make You One and Cold Rink, Hot Takes' names three. Say 'The three pullovers'.
+  3. R8.3 (line one true to the art): the Expert in Apres pick says 'a nod to being a beginner at skiing' and no picture; read the art on the live page or the review sheet and name what is drawn, noun by noun. Same for Eight Arms, Zero Hugs ('funny retro art').
+  4. R8.6: the price line names three blanks' prices as bare sale figures; the December build raises them, so check the built text reads the live December prices (pullover $44.99, heavyweight $54.99, oversized $59.99) and that no sentence says 'start at' a price no pick has.
+  5. The last FAQ answer gives no delivery time (R8.7: give the number); use the 2 to 5 business days print + 3 to 8 business days US shipping wording the other guides use.
