@@ -6319,6 +6319,103 @@ const rawGuides: Guide[] = [
     ],
     draft: false,
   },
+  {
+    // Writer lane W (2026-12-02), draft. Keyword: cropped hoodie women 18,100 / KD 10 (RankHero via scripts/keyword-gap.py, measured 2026-10-18 per docs/product-keyword-map.json; NOT re-pulled this run, RankHero returned nothing unattended). Product womens-bookish-plot-twist-cropped-hoodie still claims it in the keyword map; the collection /hoodies/cropped-hoodies/ owns the head 'cropped hoodie' (40,500 / KD 30). This guide takes the 'women' variant and links to the owner. Director: confirm the keyword and move the product claim.
+    // Facts (art, colors, fabric, sizes, policies) from the LIVE product pages on graphicteesco.com read 2026-12-02 (Shopify sign-in was unavailable); prices from src/lib/price.ts (cropped $44.99 sale, $49.99 regular, auto-repriced at build). FAQ questions are not from PAA or GSC (not available unattended).
+    // Angle: five cropped hoodies with no overlap with black-cropped-hoodie or gym-cropped-hoodie: Main Character, Politely No, Wildly Low Maintenance, My Backhand Has Opinions, Desert Bloom. All five handles are in src/data/fresh-designs.json and lead no other guide (grep guides.ts 2026-12-02).
+    // Siblings linked by slug: black-cropped-hoodie, gym-cropped-hoodie, gym-hoodies-for-women, hoodie-sizing, cozy-hoodies, how-to-wash-graphic-tees. Planned, not live: cropped-hoodie-outfits.
+    slug: 'cropped-hoodie-women',
+    keyword: 'cropped hoodie women',
+    title: 'Cropped Hoodie for Women: 5 Graphic Designs, Fit & Fabric',
+    description: 'A cropped hoodie for women with original art: Politely, No., Wildly Low Maintenance, Main Character and more. 6.5 oz fleece, S to 2XL, printed to order, free size exchange.',
+    h1: 'Cropped Hoodies for Women: Five Original Graphic Designs, How They Fit and What They Cost',
+    date: '2026-12-02',
+    cluster: 'cropped',
+    answer: 'A cropped hoodie for women is a short fleece hoodie whose hem sits at the waist, so it lines up with high-rise jeans, leggings or a skirt. Graphic Tees Co. sells five original-art ones in this guide: Politely, No., Wildly Low Maintenance, Main Character, Background Energy, My Backhand Has Opinions and Desert Bloom. Each is $44.99 in a 6.5 oz cotton and polyester fleece, sizes S to 2XL, printed after you order. {{Order by December 4, 2026 for Christmas.||Ordering after December 4 may miss Christmas delivery.}}',
+    picks: [
+      {
+        h2: 'Which cropped hoodie is for the woman who is polite and still says no?',
+        body: ['Politely, No. It is the dry, well-mannered one.'],
+        items: [
+          { slogan: 'POLITELY, NO.', tee: 'womens-bunny-cute-not-approachable-cropped-hoodie',
+            text: 'A white-and-tan bunny in a pink ribbon bow sips tea from a small floral cup, sitting among clover and pink flowers, with POLITELY, NO. in cream serif capitals beneath her. It is a 6.5 oz cropped fleece with a raw hem and dyed-to-match drawstrings, sizes S to 2XL, and it sits above the waist.' },
+        ],
+      },
+      {
+        h2: 'Which cropped hoodie is for someone who needs nothing from anyone?',
+        body: ['Wildly Low Maintenance. It is the easy-going one, in warm vintage colors.'],
+        items: [
+          { slogan: 'WILDLY LOW MAINTENANCE', tee: 'womens-floral-wildly-low-maintenance-cropped-hoodie',
+            text: 'A messy fistful of roadside wildflowers is drawn in a vintage screen-print style in faded rust, mustard, sage, cream and dusty blue, with a frayed ribbon at the stems. WILDLY sits above it in chunky mustard slab capitals and LOW MAINTENANCE below in rust. It comes in Black and Military Green, sizes S to 2XL.' },
+        ],
+        links: [{ href: '/hoodies/cropped-hoodies/', text: 'All cropped hoodies' }],
+      },
+      {
+        h2: 'Which cropped hoodie suits the friend who would rather stand at the edge of the party?',
+        body: ['Main Character, Background Energy. It is a retro anime-style print with a joke most introverts will recognize.'],
+        items: [
+          { slogan: 'MAIN CHARACTER, BACKGROUND ENERGY', tee: 'womens-anime-soft-petals-sharp-opinions-cropped-hoodie',
+            text: 'A calm anime girl in an oversized black hoodie and wide cream pants stands with her arms crossed under a blooming cherry blossom branch, a soft spotlight on her and pink petals drifting down, while pale pastel silhouettes blur behind her. MAIN CHARACTER sits above and BACKGROUND ENERGY below in bold slab capitals outlined in lilac. It comes in Black and Storm, sizes S to 2XL.' },
+        ],
+        links: [{ href: '/anime-shirts/', text: 'Anime-style tees' }],
+      },
+      {
+        h2: 'Which cropped hoodie is for a tennis player?',
+        body: ['My Backhand Has Opinions. It is the sporty one, for the courts or the coffee after.'],
+        items: [
+          { slogan: 'MY BACKHAND HAS OPINIONS', tee: 'womens-tennis-my-backhand-has-opinions-cropped-hoodie',
+            text: 'A wooden tennis racket tied with a pink ribbon bow sits beside a fuzzy optic-yellow ball mid-bounce, in cream, sage, blush and yellow with a worn print texture. MY BACKHAND in pink script and HAS OPINIONS in yellow slab capitals run below it. It comes in Black and Storm, sizes S to 2XL.' },
+        ],
+      },
+      {
+        h2: 'Which cropped hoodie is a good western gift with no words on it?',
+        body: ['Desert Bloom. It is the only one here with no text, just the picture.'],
+        items: [
+          { slogan: 'No text, just the picture', tee: 'womens-western-desert-bloom-cropped-hoodie',
+            text: 'A worn tooled cowboy boot is planted with a wide fan of blooming prickly-pear cactus pads topped with pink flowers, with desert grasses and small rocks at its base and a low sun over layered mesas behind it, in dusty pink, sage, rust, mustard and cream. It comes in Storm and Black, sizes S to 2XL.' },
+        ],
+        links: [{ href: '/hoodies/western-hoodies/', text: 'Western hoodies' }],
+      },
+    ],
+    sections: [
+      { h2: 'What is a cropped hoodie for women?',
+        body: ['It is a hooded fleece pullover cut short, with a raw hem that ends around the waist and a dropped shoulder for a relaxed sleeve. It is built to meet high-rise bottoms rather than cover them.',
+          'Graphic Tees Co. cropped hoodies have a hood and dyed-to-match drawstrings. The art is original, made for this shop, with no brand logos or licensed characters.'],
+        links: [{ href: '/hoodies/cropped-hoodies/', text: 'Cropped hoodies' }, { href: '/hoodies/graphic-hoodies-for-women/', text: 'Graphic hoodies for women' }] },
+      { h2: 'How does a cropped hoodie fit?',
+        body: ['Order your usual size for the cropped look, or one size up for a roomier fit. The hem sits above the waist, and sizes run S to 2XL.',
+          'If the size is off, Graphic Tees Co. sends one replacement in a new size free within 30 days of delivery, and you do not have to mail the first one back.'],
+        links: [{ href: '/guides/hoodie-sizing/', text: 'Hoodie sizing guide' }, { href: '/shipping-returns/', text: 'Shipping and returns' }] },
+      { h2: 'What is a cropped hoodie made of, and is it warm?',
+        body: ['Every hoodie in this guide is 52% Airlume combed and ring-spun cotton and 48% polyester fleece at 6.5 oz per square yard. That is a lighter layer meant to go over a tee or tank, warm enough for a cool evening and comfortable indoors.',
+          'For a heavier hoodie, see the cozy hoodies guide.'],
+        links: [{ href: '/guides/cozy-hoodies/', text: 'Cozy hoodies' }] },
+      { h2: 'What do you wear with a cropped hoodie?',
+        body: ['Wear it with high-rise jeans, leggings or a pleated skirt so the hem meets the waistband. A long tee or tank underneath adds a layer and covers the gap if you want one.',
+          'The hem is meant to sit at the waist, so it works best with bottoms that start there.'],
+        links: [{ href: '/cropped-graphic-tees/', text: 'Cropped graphic tees' }, { href: '/guides/black-cropped-hoodie/', text: 'Black cropped hoodies' }] },
+      { h2: 'How do you wash a cropped hoodie so the print lasts?',
+        body: ['Turn it inside out, wash cold with similar colors, then tumble dry low or hang it dry. Skip bleach and fabric softener, and never iron directly on the print.',
+          'The design is printed on the fabric, so gentle care keeps the lettering and the colors sharp.'],
+        links: [{ href: '/guides/how-to-wash-graphic-tees/', text: 'How to wash graphic tees' }] },
+      { h2: 'What does a cropped hoodie cost, and when does it arrive?',
+        body: ['Every cropped hoodie in this guide is $44.99. US shipping is free on orders of $45 or more, so one hoodie is a dollar short; add any small item to ship free. Each one is printed after you order it, in about 2 to 5 business days, then ships in about 3 to 8 business days in the US.',
+          '{{For Christmas, order by Friday, December 4, 2026 to leave a margin.||Ordering after December 4 may miss Christmas delivery.}} Buying for a group? Order 10 or more items in one cart and 15% comes off at checkout.'],
+        links: [{ href: '/group-shirts/', text: 'Group orders' }] },
+      { h2: 'Where can you find more hoodie ideas?',
+        body: ['For the gym, see gym cropped hoodies and gym hoodies for women. For a plain black one, see black cropped hoodies.'],
+        links: [{ href: '/guides/gym-cropped-hoodie/', text: 'Gym cropped hoodies' }, { href: '/guides/gym-hoodies-for-women/', text: 'Gym hoodies for women' }, { href: '/guides/black-cropped-hoodie/', text: 'Black cropped hoodies' }, { href: '/hoodies/', text: 'Graphic hoodies' }] },
+    ],
+    faqs: [
+      { q: 'What is a cropped hoodie for women?', a: 'A short hooded fleece pullover with the hem at the waist. The Graphic Tees Co. cropped hoodies are 6.5 oz fleece, 52% cotton and 48% polyester, in sizes S to 2XL, for $44.99.' },
+      { q: 'How should a cropped hoodie fit?', a: 'Order your usual size for the cropped look, or one size up for a roomier fit. Graphic Tees Co. also sends one free replacement in a new size within 30 days of delivery.' },
+      { q: 'Is a cropped hoodie warm?', a: 'It is a lighter layer. The Graphic Tees Co. cropped hoodie is a 6.5 oz fleece, so it suits a tee or tank on a cool evening, not deep winter on its own.' },
+      { q: 'What do you wear with a cropped hoodie?', a: 'High-rise jeans, leggings or a pleated skirt, so the hem meets the waistband. A long tee or tank underneath adds a layer on a Graphic Tees Co. cropped hoodie.' },
+      { q: 'How do I wash a graphic cropped hoodie?', a: 'Turn it inside out, wash cold with similar colors, then tumble dry low or hang it. Skip bleach and fabric softener, and never iron on the print of a Graphic Tees Co. hoodie.' },
+      { q: 'How long does a cropped hoodie take to arrive?', a: 'Graphic Tees Co. prints each one after you order, in about 2 to 5 business days, then ships in about 3 to 8 business days in the US. US shipping is free on orders of $45 or more.' },
+    ],
+    draft: true,
+  },
 ];
 
 // Only approved guides are built and linked.
