@@ -6416,6 +6416,96 @@ const rawGuides: Guide[] = [
     ],
     draft: true,
   },
+  {
+    // Siblings linked by slug: funny-hoodies, cute-hoodies-for-women, cozy-hoodies, aesthetic-hoodies, cropped-hoodie-women, gym-hoodies-for-women, hoodie-sizing, thick-hoodies, how-to-wash-graphic-tees (all live drafts or live). Planned, not live: funny-hoodies-for-teachers.
+    slug: 'funny-hoodies-for-women',
+    keyword: 'funny hoodie women',
+    title: 'Funny Hoodies for Women: 5 Original Designs, Weights and Fit',
+    description: 'Funny hoodies for women with one dry line and original art: Expert in Apres, I Brought You a Sock, Eight Arms Zero Hugs and more. 8 to 10 oz fleece, printed to order.',
+    h1: 'Funny Hoodies for Women: Five Original Designs, What Each Weighs and How It Fits',
+    date: '2026-12-02',
+    cluster: 'hoodies',
+    answer: 'A funny hoodie for women is a fleece hoodie with one dry line and a picture that earns it. Graphic Tees Co. has five original ones in this guide: Expert in Apres, No, I Won\'t Make You One, I Brought You a Sock, Cold Rink, Hot Takes and Eight Arms, Zero Hugs. They run from an 8 oz pullover to a 10 oz heavyweight and oversized, in sizes S to 3XL (XS to 3XL on the heavyweight), printed after you order. {{Order by December 4, 2026 for Christmas.||Ordering after December 4 may miss Christmas delivery.}}',
+    picks: [
+      {
+        h2: 'Which funny hoodie is for the friend who skis for the lodge?',
+        body: ['Expert in Apres. It is the one for a woman who is better at the fireplace than the slope.'],
+        items: [
+          { slogan: 'EXPERT IN APRES (beginner at skiing)', tee: 'womens-apres-ski-expert-in-apres-hoodie',
+            text: 'Retro 1970s ski-poster art with the line EXPERT IN APRES and a nod to being a beginner at skiing, in burgundy, pink and cream. It is an 8 oz classic-fit pullover with a double-lined hood and front pouch pocket, in Sand and Navy, sizes S to 3XL.' },
+        ],
+        links: [{ href: '/hoodies/graphic-hoodies-for-women/', text: 'Graphic hoodies for women' }],
+      },
+      {
+        h2: 'Which funny hoodie is for a crocheter who is tired of taking orders?',
+        body: ['No, I Won\'t Make You One. It says what every crocheter has wanted to say at a family dinner.'],
+        items: [
+          { slogan: 'NO, I WON\'T MAKE YOU ONE.', tee: 'womens-crochet-no-i-wont-make-you-one-hoodie',
+            text: 'A granny-square sweater in mustard, red, sage and cream sits with a paper tag, a crochet hook and a ball of yarn. NO, I WON\'T runs above it and MAKE YOU ONE. below, both in red capitals. It is an 8 oz pullover in Sand and Sport Grey, sizes S to 3XL.' },
+        ],
+      },
+      {
+        h2: 'Which funny hoodie is for a golden retriever owner?',
+        body: ['I Brought You a Sock. It is the heavyweight one, built for cold dog walks.'],
+        items: [
+          { slogan: 'I BROUGHT YOU A SOCK.', tee: 'womens-golden-retriever-i-brought-you-a-sock-heavyweight-hoodie',
+            text: 'A golden retriever holds a striped sock among wildflowers, with I BROUGHT YOU A SOCK. in rust, brown and navy and coral flowers around it. It is a 10 oz heavyweight fleece hoodie with a relaxed fit, in Sandstone and Grey Heather, sizes XS to 3XL.' },
+        ],
+        links: [{ href: '/hoodies/heavyweight-hoodies/', text: 'Heavyweight hoodies' }],
+      },
+      {
+        h2: 'Which funny hoodie is for a hockey mom who lives at the rink?',
+        body: ['Cold Rink, Hot Takes. It is the one for early ice time and strong opinions about the referee.'],
+        items: [
+          { slogan: 'COLD RINK, HOT TAKES.', tee: 'womens-hockey-cold-rink-hot-takes-hoodie',
+            text: 'A steaming thermos and a rolled plaid blanket sit on a bleacher with youth skates hanging by their laces. COLD RINK, sits above in cream and HOT TAKES. runs below in faded red, both outlined in navy. It is an 8 oz pullover in Sand and Sport Grey, sizes S to 3XL.' },
+        ],
+      },
+      {
+        h2: 'Which funny hoodie is for someone who does not want a hug?',
+        body: ['Eight Arms, Zero Hugs. It is the oversized one, for the friend with a flat stare and plenty of arms.'],
+        items: [
+          { slogan: 'EIGHT ARMS, ZERO HUGS', tee: 'womens-octopus-eight-arms-zero-hugs-oversized-hoodie',
+            text: 'An octopus stands with all eight arms tightly crossed and a flat stare, in funny retro art. It is a 10 oz oversized hoodie in 60% cotton and 40% polyester with brushed fleece inside and a double-layered hood, in Dust and Navy, sizes S to 3XL.' },
+        ],
+        links: [{ href: '/hoodies/oversized-hoodies/', text: 'Oversized hoodies' }],
+      },
+    ],
+    sections: [
+      { h2: 'What makes a hoodie funny for women, and not just a slogan?',
+        body: ['A good one has a picture and a line that work together. The line is short and dry, and the art is drawn well enough to wear without the joke.',
+          'Graphic Tees Co. makes its own art for every hoodie. There are no brand logos, no licensed characters and no team marks, so the joke is the only thing on the front.'],
+        links: [{ href: '/hoodies/graphic-hoodies-for-women/', text: 'Graphic hoodies for women' }, { href: '/guides/funny-hoodies/', text: 'Funny hoodies' }] },
+      { h2: 'How heavy are these hoodies, and which one is warmest?',
+        body: ['The two pullovers in this guide that are 8 oz are Expert in Apres, No, I Won\'t Make You One and Cold Rink, Hot Takes: 50% cotton and 50% polyester, midweight, easy over a tee or a long sleeve. I Brought You a Sock and Eight Arms, Zero Hugs are 10 oz, so they are the warmest.',
+          'For more on what 10 oz fleece feels like, read the thick hoodies guide.'],
+        links: [{ href: '/guides/thick-hoodies/', text: 'Thick hoodies' }, { href: '/guides/cozy-hoodies/', text: 'Cozy hoodies' }] },
+      { h2: 'What size should you order?',
+        body: ['Expert in Apres, No, I Won\'t Make You One and Cold Rink, Hot Takes are classic unisex pullovers: order your usual size, or go up one for a roomier layer over a sweater. I Brought You a Sock is a relaxed fit in XS to 3XL. Eight Arms, Zero Hugs is cut roomy and boxy on purpose, so order your usual size for the oversized look or size down one for a closer fit.',
+          'If the size is off, Graphic Tees Co. sends one replacement in a new size free within 30 days of delivery, and you do not mail the first one back.'],
+        links: [{ href: '/guides/hoodie-sizing/', text: 'Hoodie sizing guide' }, { href: '/shipping-returns/', text: 'Shipping and returns' }] },
+      { h2: 'How do you wash a graphic hoodie so the print lasts?',
+        body: ['Turn it inside out, wash cold with similar colors, then tumble dry low or hang it dry. Skip bleach and fabric softener, and never iron over the print.',
+          'The art is printed on the fabric, so gentle care keeps the lettering and the colors sharp.'],
+        links: [{ href: '/guides/how-to-wash-graphic-tees/', text: 'How to wash graphic tees' }] },
+      { h2: 'What do these hoodies cost, and when do they arrive?',
+        body: ['The pullovers start at $39.99, the heavyweight is $49.99 and the oversized is $54.99. US shipping is free on orders of $45 or more. Each one is printed after you order it, then ships in the US with tracking.',
+          '{{For Christmas, order by Friday, December 4, 2026 to leave a margin.||Ordering after December 4 may miss Christmas delivery.}} Buying for a group? Order 10 or more items in one cart and 15% comes off at checkout.'],
+        links: [{ href: '/group-shirts/', text: 'Group orders' }] },
+      { h2: 'Where can you find more hoodies for women?',
+        body: ['For a shorter cut, see cropped hoodies for women. For softer colors, see aesthetic hoodies, and for the gym, see gym hoodies for women.'],
+        links: [{ href: '/guides/cropped-hoodie-women/', text: 'Cropped hoodies for women' }, { href: '/guides/aesthetic-hoodies/', text: 'Aesthetic hoodies' }, { href: '/guides/gym-hoodies-for-women/', text: 'Gym hoodies for women' }, { href: '/guides/cute-hoodies-for-women/', text: 'Cute hoodies for women' }, { href: '/hoodies/', text: 'Graphic hoodies' }] },
+    ],
+    faqs: [
+      { q: 'What is a funny hoodie for women?', a: 'A fleece hoodie with one dry line and original art. The five Graphic Tees Co. hoodies in this guide run from an 8 oz pullover to a 10 oz heavyweight and oversized, in sizes S to 3XL.' },
+      { q: 'Which funny hoodie is warmest?', a: 'I Brought You a Sock and Eight Arms, Zero Hugs from Graphic Tees Co. are 10 oz fleece, the heaviest in this guide. The other three are 8 oz pullovers, better as a layer over a tee.' },
+      { q: 'How should a funny hoodie fit?', a: 'Order your usual size for a regular fit, or go up one for a roomier layer. Graphic Tees Co. also sends one free replacement in a new size within 30 days of delivery.' },
+      { q: 'How do I wash a graphic hoodie?', a: 'Turn it inside out, wash cold with similar colors, then tumble dry low or hang it. Skip bleach and fabric softener, and never iron on the print of a Graphic Tees Co. hoodie.' },
+      { q: 'Are funny hoodies a good gift?', a: 'Yes, when the joke fits the person. Graphic Tees Co. matches each one to a type of woman: the skier at the lodge, the crocheter, the dog owner, the hockey mom, the one who skips hugs.' },
+      { q: 'How long does a funny hoodie take to arrive?', a: 'Graphic Tees Co. prints each one after you order, then ships it in the US with tracking. US shipping is free on orders of $45 or more.' },
+    ],
+    draft: true,
+  },
 ];
 
 // Only approved guides are built and linked.
