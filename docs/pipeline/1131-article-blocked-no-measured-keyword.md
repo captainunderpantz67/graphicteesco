@@ -1,0 +1,17 @@
+---
+status: PARKED
+lane: W
+type: article
+cluster: hoodies
+keyword: none (no measured, unowned keyword with 3+ A-grade picks)
+slug: none
+---
+Writer run 2026-12-05 wrote no article; nothing was added to src/data/guides.ts.
+## Why
+- RankHero via scripts/keyword-gap.py returned null for every phrase tried (funny hunting shirts, fishing hoodie, hunting hoodie, funny gym hoodies, hoodies for guys, funny camo hoodie, gifts for hunters, funny hiking shirts). R2.1: no measurement, no build. Per the 2026-12-02 REDO on #1130, a claimed phrase is not reused.
+- Measured phrases in src/data/keyword-bank.json that are not claimed by a collection or guide: gym tops women 33,100/KD8 and gym clothes women 14,800/KD10 (both look like R2.10 blended numbers, no competition count, and only 4 women's gym/pilates A-grade picks exist, all already in pilates-gifts or gym-hoodies-for-women); mens hunting hoodie 880/KD26 (only 2 hunting hoodies in src/data/fresh-designs.json: Tag Soup and Not Lost. Scouting.; the camo hoodies used in christmas-gifts-for-hunters are not in the A-grade list; Not Lost. Scouting. already appears in 2 guides); gym hoodie men 1,000/KD24 (collides with the gym-hoodies and gym-hoodies-for-men collections, R2.8).
+- Zip-up hoodie women is owned by its collection (R9.11).
+## Needed to unblock
+- RankHero answering (or a Search Console/DataForSEO pull) so a fresh keyword-gap.py sweep can run, and 3+ new A-grade products in the hunting or women's gym niche.
+## Log
+- 2026-12-05 UTC writer: parked, no article written.
