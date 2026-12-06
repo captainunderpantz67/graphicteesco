@@ -29,6 +29,7 @@ Things that need Sam's laptop and Chrome. Sam opens the computer about once a da
 - 2026-11-10: Search Console URL Inspection > Request indexing for https://graphicteesco.com/hoodies/christmas-hoodies/ (push 2 copy is live; docs/pipeline/1030 step 6).
 
 ## TikToks to review
+- 2026-12-06 (Telegram 23:43 UTC): TikTok link from Sam with no note (https://www.tiktok.com/t/ZPNneQQ4a/). Not reviewed yet; nothing asked of us beyond saving it.
 - 2026-11-10 (Telegram 02:49 UTC): TikTok link from Sam with no note (https://www.tiktok.com/t/ZTP2BUrdD/). Not reviewed yet; nothing asked of us beyond saving it.
 - 2026-11-07 (Telegram 23:45 UTC): TikTok link from Sam with no note (https://www.tiktok.com/t/ZPLVY7ELr/). Not reviewed yet; nothing asked of us beyond saving it.
 - 2026-10-25 (Telegram 03:03 UTC): TikTok link from Sam with no note (https://www.tiktok.com/t/ZTf9qn9Fp/). Not reviewed yet; nothing asked of us beyond saving it.
