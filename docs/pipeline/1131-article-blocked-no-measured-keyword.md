@@ -15,3 +15,4 @@ Writer run 2026-12-05 wrote no article; nothing was added to src/data/guides.ts.
 - RankHero answering (or a Search Console/DataForSEO pull) so a fresh keyword-gap.py sweep can run, and 3+ new A-grade products in the hunting or women's gym niche.
 ## Log
 - 2026-12-05 UTC writer: parked, no article written.
+- 2026-12-06 UTC writer: keyword-gap.py still returns null (RankHero down); parked again, no article written.
