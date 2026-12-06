@@ -16,3 +16,4 @@ Writer run 2026-12-05 wrote no article; nothing was added to src/data/guides.ts.
 ## Log
 - 2026-12-05 UTC writer: parked, no article written.
 - 2026-12-06 UTC writer: keyword-gap.py still returns null (RankHero down); parked again, no article written.
+- 2026-12-06 20:45 UTC writer: second run today, keyword-gap.py still null (RankHero down); parked, no article written.
