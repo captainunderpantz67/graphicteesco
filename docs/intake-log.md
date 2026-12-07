@@ -1,3 +1,5 @@
+RUNNING director since 2026-12-07 23:13 UTC
+
 2026-12-07 21:30 UTC — [B] Builder run: Shopify MCP still refused (store_info: sign in again); no DRAFT can be created; built 0 items, took no lock. Needs Sam to re-authorize Shopify.
 
 2026-12-07 17:30 UTC — [B] Builder run: Shopify MCP still refused (store_info: sign in again, also after a ToolSearch reconnect); no DRAFT can be created; built 0 items, took no lock. Needs Sam to re-authorize Shopify.
