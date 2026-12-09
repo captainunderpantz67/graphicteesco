@@ -21,3 +21,4 @@ Writer run 2026-12-05 wrote no article; nothing was added to src/data/guides.ts.
 - 2026-12-07 20:39 UTC writer: RankHero still HTTP 403; parked again, no article written.
 - 2026-12-08 15:45 UTC writer: keyword-gap.py still null (RankHero unreachable/blocked); no new products; parked again, no article written.
 - 2026-12-08 20:45 UTC writer: RankHero still HTTP 403, keyword-gap.py null; parked again, no article written.
+- 2026-12-09 15:45 UTC writer: RankHero still HTTP 403, keyword-gap.py null. Re-scanned keyword-bank.json measured phrases: every one with 3+ fitting A-grade picks is claimed by a collection/guide (R2.8); football/womens football phrases (2,900/KD16) have 0 A-grade picks. Parked again, no article written.
