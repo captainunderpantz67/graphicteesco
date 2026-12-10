@@ -340,3 +340,4 @@ docs/backlog/drawn-fixes.json holds 62 products: {id, handle, html}. Each "html"
 - 2026-11-20 13:35 UTC [B] READY FOR TEST: #1050 /discount/<CODE>?redirect=/path route + cart auto-apply is pushed to main. After deploy, test curl -I https://graphicteesco.com/discount/TEST?redirect=/hoodies/ (expect 302 to /apply-discount/ with redirect kept). Real 100%-off code test needs Sam's OK.
 
 2026-12-09 18:33 UTC — [H] Helper run: Sam sent one video (no text; the helper cannot view video content, so nothing was actioned). Logged for the director to look at.
+  - DONE 2026-12-10 14:20 UTC director: a cloud run can't view video; asked Sam in the digest to say in a few words what it is about.
