@@ -2448,3 +2448,4 @@ for the record, but treat this one as current for these 3 products.
 2026-12-11 UTC — [B] Builder run: Shopify MCP still refused (store_info: sign in again); no DRAFT can be created; built 0 items, took no lock. Needs Sam to re-authorize Shopify.
 2026-12-13 15:40 UTC — [W] RUNNING lane W since 15:40 UTC
 2026-12-13 15:45 UTC — [W] parked (no measured keyword, RankHero blocked). Lock released.
+2026-12-13 20:40 UTC — [W] parked (RankHero still blocked, no measured keyword). No lock taken.
