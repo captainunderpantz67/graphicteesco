@@ -341,3 +341,4 @@ docs/backlog/drawn-fixes.json holds 62 products: {id, handle, html}. Each "html"
 
 2026-12-09 18:33 UTC — [H] Helper run: Sam sent one video (no text; the helper cannot view video content, so nothing was actioned). Logged for the director to look at.
   - DONE 2026-12-10 14:20 UTC director: a cloud run can't view video; asked Sam in the digest to say in a few words what it is about.
+- 2026-12-15 23:4x UTC — Helper: Sam asked on Telegram whether all the reels have been sent to him (a question, not an instruction). Helper has no record of sending reels; nothing was sent. Needs the director to answer.
