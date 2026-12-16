@@ -225,6 +225,8 @@ Overrides any older priority order until Dec 25, 2026. Caps, quality rules and t
 
 - **R6.13 The first photo shows the printed side (Sam 2026-10-20).** A product's first image is always the side with the print. The plain back-neck logo shot goes last. Seven redo products still opened on the blank back after their redo added new fronts (Sam spotted the blank National Park hoodie). On any redo that adds mockups, the builder moves the printed front to position 1 and the logo back to the end before REVIEW. The director checks image 1 on every review. The audit flags an image 1 whose alt says "back view" and "neck logo".
 
+- **R6.14 Video standard (Sam 2026-12-16, after the first social video tests):** any product or social video uses the brand fonts, centre-justified on-screen text (like the social posts), real audio, and a clean, tight colour key with no fringe or halo around the cut-out. Make one polished piece first as the test before any batch. No pipeline role makes or posts video yet; this applies to whichever session does.
+
 ## R7. Product build standard
 1. **Blanks and facts** (copy facts only from the supplier spec):
    - **Tee:** Bella+Canvas 3001 (unisex/men's), lightweight 4.2 oz. Never "midweight".
