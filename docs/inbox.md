@@ -343,3 +343,5 @@ docs/backlog/drawn-fixes.json holds 62 products: {id, handle, html}. Each "html"
   - DONE 2026-12-10 14:20 UTC director: a cloud run can't view video; asked Sam in the digest to say in a few words what it is about.
 - 2026-12-15 23:4x UTC — Helper: Sam asked on Telegram whether all the reels have been sent to him (a question, not an instruction). Helper has no record of sending reels; nothing was sent. Needs the director to answer.
   - DONE 2026-12-16 14:1x UTC director: answered in today's Telegram digest: no run makes or sends reels or messages anyone but Sam; asked him who and which reels if he wants some made or sent.
+
+- 2026-12-16 14:46 UTC [H] Helper: Sam sent 3 messages (sent 2026-12-16 02:51 to 2026-12-16 02:53 UTC) reacting to the video work: the colour keying looks sloppy and needs tightening (he suggested using Fable, since there are plenty of Fable credits); brand fonts should be used; text on video should be centre-justified like today's social posts; the videos have no audio; he wants one piece made polished first, as a test of what the system can do. Passed to the director; no action by this role.
