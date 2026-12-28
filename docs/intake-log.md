@@ -2651,3 +2651,4 @@ for the record, but treat this one as current for these 3 products.
 2026-12-23 20:40 UTC — [W] parked (RankHero still 403, no measured unowned keyword). No lock taken.
 2026-12-24 20:40 UTC — [W] parked (RankHero still returns no data, no measured unowned keyword). No lock taken.
 2026-12-27 20:40 UTC — [W] parked (RankHero still returns no data, no measured unowned keyword). No lock taken.
+2026-12-28 21:3x UTC — [B] Builder run: Shopify MCP still refused (store_info: sign in again); no DRAFT can be created; built 0 items, took no lock. Needs Sam to re-authorize Shopify.
