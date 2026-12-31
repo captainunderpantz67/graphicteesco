@@ -1,4 +1,4 @@
-RUNNING director since 2026-12-31T14:13Z
+2026-12-31 14:1x UTC — [D] Director run: director card, whole rulebook and inbox read (unchanged; inbox nothing new from Sam). Shopify MCP still answers 'sign in again' (store_info refused, also after a ToolSearch reconnect; day 31), so nothing reviewed live, published or repriced; #1123 still pending. REVIEW: only #457/#458 (held, R3.15), so 0 published (Dec 31 Chicago 0 of 6). Queue unchanged: READY = 31 by status line, $0-buildable READY = 7, inside 6-12; no new briefs while builders cannot create drafts. Site: /, /hoodies/christmas-hoodies/ and /christmas-shirts/ all 200. Telegram digest sent (first run after 12:00 UTC: 0 live, reconnect ask, 31 READY / 44 REDO / 63 PARKED / 2 held). Lock released.
 
 2026-12-31 13:4x UTC — [B] Builder run: Shopify MCP still refused (store_info: sign in again, twice; day 31); no DRAFT can be created; built 0 items, took no lock. Needs Sam to re-authorize Shopify.
 
